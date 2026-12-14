@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>South Hospital Locator — Care Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+  />
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+  <div id="loadingOverlay" class="loading-overlay" aria-hidden="true">
+    <div class="loading-mark">
+      <svg viewBox="0 0 64 64" width="64" height="64" class="draw-cross">
+        <path d="M32 10 V54 M10 32 H54" stroke="#E4572E" stroke-width="6" stroke-linecap="round" fill="none" />
+      </svg>
+      <p class="loading-title">Care Atlas</p>
+    </div>
+  </div>
+
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <main class="atlas-stage">
+    <div id="map" role="region" aria-label="Interactive Care Atlas map of hospitals"></div>
+
+    <!-- Solid / Blurred Top Header Dock -->
+    <header class="top-dock" aria-label="Search and filters">
+      <div class="top-row">
+        <div class="atlas-brand">
+          <span class="brand-cross" aria-hidden="true">+</span>
+          <div class="brand-text">
+            <h1 class="brand-title">Care Atlas</h1>
+            <p class="brand-sub">South India Hospitals</p>
+          </div>
+        </div>
+
+        <div class="command-bar-wrap">
+          <label for="searchInput" class="sr-only">Search a hospital, speciality or place</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search hospital, speciality or place... (/)"
+            autocomplete="off"
+          />
+          <label class="contact-pill" for="contactOnlyToggle" title="Show only hospitals with contact details">
+            <input type="checkbox" id="contactOnlyToggle" />
+            <span>Has contact</span>
+          </label>
+          <div id="searchSuggestions" class="suggestions-dropdown hidden" role="listbox"></div>
+        </div>
+
+        <div class="atlas-utilities">
+          <button id="toggleListBtn" class="atlas-btn" type="button" aria-expanded="false" aria-controls="listDrawer">
+            ☰ List <span id="listCountBadge" class="mono-pill">0</span>
+          </button>
+          <button id="compareOpenBtn" class="atlas-btn hidden" type="button">
+            ⚖ Compare <span id="compareCountBadge" class="mono-pill">0</span>
+          </button>
+          <button id="themeToggle" class="atlas-btn" type="button" aria-label="Toggle dark or light mode">
+            <span id="themeIcon" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- District Tabs (horizontally scrollable with right fade) -->
+      <div class="scroll-row-wrap">
+        <nav class="district-pills" aria-label="District switcher">
+          <button class="district-pill active" data-district="All" type="button">
+            All <span class="mono-count" id="countAll">0</span>
+          </button>
+          <button class="district-pill" data-district="Tirunelveli" type="button">
+            Tirunelveli · <span class="mono-count" id="countTirunelveli">0</span>
+          </button>
+          <button class="district-pill" data-district="Kanyakumari" type="button">
+            Kanyakumari · <span class="mono-count" id="countKanyakumari">0</span>
+          </button>
+          <button class="district-pill" data-district="Thiruvananthapuram" type="button">
+            Thiruvananthapuram · <span class="mono-count" id="countThiruvananthapuram">0</span>
+          </button>
+          <button id="clearFiltersBtn" class="clear-filters-btn hidden" type="button">Clear filters</button>
+        </nav>
+      </div>
+
+      <!-- Speciality Quick Chips (horizontally scrollable with right fade) -->
+      <div class="scroll-row-wrap">
+        <div class="speciality-strip" role="region" aria-label="Speciality quick filters">
+          <button class="spec-chip active" data-spec="All" type="button">All Specialities</button>
+          <button class="spec-chip" data-spec="Cardiology" type="button">Cardiology</button>
+          <button class="spec-chip" data-spec="Obstetrics and Gynaecology" type="button">Maternity</button>
+          <button class="spec-chip" data-spec="Ophthalmology" type="button">Eye</button>
+          <button class="spec-chip" data-spec="Dentistry" type="button">Dental</button>
+          <button class="spec-chip" data-spec="Orthopaedics" type="button">Ortho</button>
+          <button class="spec-chip" data-spec="Paediatrics" type="button">Paediatrics</button>
+          <button class="spec-chip" data-spec="Neurology" type="button">Neuro</button>
+          <button class="spec-chip" data-spec="General Medicine" type="button">General Medicine</button>
+          <button class="spec-chip" data-spec="Emergency & Trauma" type="button">Trauma</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Collapsible Directory Drawer (340px, closed by default) -->
+    <aside id="listDrawer" class="list-drawer" aria-label="Hospital directory list">
+      <div class="drawer-handle" aria-hidden="true"><span></span></div>
+      <div class="drawer-header">
+        <div>
+          <h2 class="drawer-title">Directory</h2>
+          <p id="resultsCount" class="mono-sub" aria-live="polite">Loading...</p>
+        </div>
+        <button id="closeListBtn" class="icon-btn" type="button" aria-label="Close list drawer">✕</button>
+      </div>
+      <div id="hospitalList" class="hospital-list" role="list"></div>
+    </aside>
+
+    <!-- Case File Details Card (380px) -->
+    <article id="detailsPanel" class="case-file hidden" role="dialog" aria-modal="false" aria-labelledby="detailName">
+      <div class="case-file-top">
+        <div class="case-nav">
+          <button id="prevHospitalBtn" class="atlas-btn btn-xs" type="button" aria-label="Previous hospital">← Prev</button>
+          <button id="nextHospitalBtn" class="atlas-btn btn-xs" type="button" aria-label="Next hospital">Next →</button>
+        </div>
+        <button id="closeDetailsBtn" class="icon-btn" type="button" aria-label="Close case file">✕</button>
+      </div>
+      <div id="detailsContent" class="case-file-body"></div>
+      <footer class="case-file-footer">
+        Details may change. Please call to confirm before visiting.
+      </footer>
+    </article>
+
+    <!-- Collapsible Legend (Bottom-Left above zoom control) -->
+    <div id="atlasLegend" class="atlas-legend" aria-label="Map legend">
+      <button id="legendToggleBtn" class="legend-toggle" type="button" aria-expanded="true">Legend ▾</button>
+      <div id="legendBody" class="legend-body">
+        <span class="legend-item"><span class="swatch swatch-ink"></span> Gov</span>
+        <span class="legend-item"><span class="swatch swatch-teal"></span> Private</span>
+        <span class="legend-item"><span class="swatch swatch-vermilion"></span> 24/7</span>
+      </div>
+    </div>
+
+    <!-- Compare Modal -->
+    <section id="compareModal" class="compare-modal hidden" role="dialog" aria-modal="true" aria-label="Compare hospitals">
+      <div class="compare-card">
+        <div class="compare-header">
+          <h2>Compare Hospitals</h2>
+          <button id="closeCompareBtn" class="icon-btn" type="button" aria-label="Close compare view">✕</button>
+        </div>
+        <div id="compareGrid" class="compare-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>

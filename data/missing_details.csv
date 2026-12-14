@@ -1,0 +1,843 @@
+id,name,district,state,address
+osm-node-1685476652,A D J Hospital,Tirunelveli,Tamil Nadu,Main Road
+osm-node-1689961963,Jerry Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2262767875,Rajan hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2262767900,Govt hospital (siddha only),Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2363078212,Kuzhanthai Sanjeevi Hospital,Kanyakumari,Tamil Nadu,"Ramavarmapuram, Nagercoil, Jawahar Street"
+osm-node-2364135060,Dr. Gopalapillai Jawahar Hospital,Kanyakumari,Tamil Nadu,"2A/1, Near Pd.Pilllai Hall, K. P. Road, Ramavarmapuram, Simon Nagar, Nagercoil"
+osm-node-2364874919,Kottar Government Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2364874921,Life Care Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2365395931,SP Scan Centre,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2370307059,Muthunayagam Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2371807803,Dr. Jayaharan Memorial Hospital,Kanyakumari,Tamil Nadu,"Court Road, 15/16-33, Near Slb School, Victoria Press Road, Dennison Road, Nagercoil"
+osm-node-2394940227,Dr. Agarwal's Eye Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2594120260,AVR Pillai Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2594120285,Earl Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2594120307,Joe Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2602930279,Joseph Daisy Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-2701127499,Little Flower Hospital,Kanyakumari,Tamil Nadu,"Ramanputhur Junction, Nagercoil"
+osm-node-4292831731,SN Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-4764533046,"Vasan Eye Care Hospital, Kanniyakumari",Kanyakumari,Tamil Nadu,"No 56/57, M S Road Vadesry, Nagercoil"
+osm-node-4764535106,Srinivasa Hospitals,Kanyakumari,Tamil Nadu,"#5/146-2, Tirunelvely Main Road,Therekalputhoor,Thirupathisaram (Po)"
+osm-node-4764535890,Santhosh Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-4865811621,Franklin Hospital,Kanyakumari,Tamil Nadu,"#15-258 A-1, Trivandrum Road,Near Over Bridge,Parvathipuram, Kalkulam"
+osm-node-4869613924,ganeshmani hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-5079391158,Balaji Clinic (eye),Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-5338402909,Be Well Hospital,Kanyakumari,Tamil Nadu,"Simon Nagar, Ramavarmapuram"
+osm-node-6095604686,Holy Cross Hospital,Kanyakumari,Tamil Nadu,"Vettoornimadam, Near By Vadasery Bus Stand"
+osm-node-6914768007,"Thangam Hospital, Kanniyakumari",Kanyakumari,Tamil Nadu,"Old No-177B/New No-236, Chithambaranagar Chithambaranagar"
+osm-node-6914880495,Vijayakumar Hospital,Kanyakumari,Tamil Nadu,Swamiyarmadam Kattathurai Marthandam Marthandam
+osm-node-6914880559,Moses Mathias Hospital,Kanyakumari,Tamil Nadu,"K.P.Road, Mathias Nagar, Nagercoil"
+osm-node-6914910270,Sri Padmanaba Hospital,Kanyakumari,Tamil Nadu,"16-274, Near Leon Nagar, Colachel, Karungal Road"
+osm-node-6914911770,Manju Hospital,Kanyakumari,Tamil Nadu,"8B, Marthandam Po., Main Road"
+osm-node-6914937607,Sri Ram Orthopaedic Hospital,Kanyakumari,Tamil Nadu,"Edalakudy , Nagercoil"
+osm-node-6915215712,Padma Hospital,Kanyakumari,Tamil Nadu,"75-40, Kottar, Vagaiyadi South Street."
+osm-node-6915218700,Vinodh Hospital,Kanyakumari,Tamil Nadu,"5/76G2, Marthandam & Po., Railway Station Road"
+osm-node-6915226941,George Mission Hospital,Kanyakumari,Tamil Nadu,"47B, Eathamozhi Rd, Opp.To George Mission Hospital, Chenthooran Nagar, Kottar"
+osm-node-6915252063,Vekateshwara Hospitals,Tirunelveli,Tamil Nadu,#7D High Ground St Thomas Road
+osm-node-6915460082,"Shiva Hospital, Tirunelveli",Tirunelveli,Tamil Nadu,180/273 Kannimaramman Kovil Street Tenkasi
+osm-node-6916094871,"Vasan Eye Care Hospital, Tirunelveli",Tirunelveli,Tamil Nadu,"341/2, North Bye Pass Road, Vannarpettai"
+osm-node-6926049946,Grace Hospital and Nursing Home,Thiruvananthapuram,Kerala,"Ppm Junction,Near C.S.T.Chruch ,Vilavancode"
+osm-node-6926107776,"St. Luke Hospital, Kanniyakumari",Kanyakumari,Tamil Nadu,"Marthandam Road, Thengapattnam"
+osm-node-6926175049,"Dr Agarwal's Eye Hospital, Vannarpet",Tirunelveli,Tamil Nadu,"Land Mark Towers, 10/1/15,South Bye Pass Road, Opp:To Bsnl,Vannarpet"
+osm-node-6926188824,Kumaravel Hospital,Kanyakumari,Tamil Nadu,"43/15A, Dvd Colony Kottar, Kottar,Nagercoil"
+osm-node-6926494037,Kauvery Hospital,Tirunelveli,Tamil Nadu,"110E/20/1, North By-Pass Road Vannarpet"
+osm-node-6926687284,Abdul Khadir Hospital,Kanyakumari,Tamil Nadu,"Kottar, Nagercoil Kanniyakumari"
+osm-node-6927326944,Dr Agnes' Joseph Hospital,Tirunelveli,Tamil Nadu,"R5, Chatram St, Murugankurichi"
+osm-node-6927340827,Ramamurthy Hospital,Kanyakumari,Tamil Nadu,"No.1, Perianadar Street,P.W.D. Road,Opposite Police Quarters"
+osm-node-6928140338,"Giri Thangam Hospital,Colachal",Kanyakumari,Tamil Nadu,"2-103, Vkp.School, Colachel, Main Road, Colachel."
+osm-node-6928166792,Dr. Anto Ent Head and Neck Hospital,Kanyakumari,Tamil Nadu,"No:34-F, Distillary Road, Nagercoil"
+osm-node-6928330849,Dr. J. Mathias Hospital,Kanyakumari,Tamil Nadu,"Kottar-Parvathipuram Road,Near Palpannai Bus Stop"
+osm-node-6928330854,Ezhilarasu Children and Specialities Hospital,Kanyakumari,Tamil Nadu,"2, Asarimar South Street, Meenakshipuram, Nagercoil, Nadarajapuram"
+osm-node-6928756297,Dr. Nambiyappan Hospitals,Tirunelveli,Tamil Nadu,"10-B/1H/4, T.V.M Road, Vannarpettai ( Behind Iskcon Temple)"
+osm-node-6928834005,Arul Mission Hospital,Tirunelveli,Tamil Nadu,"Nh 7, North Main Road, Vallioor-627 117"
+osm-node-6928879663,"A.J. Hospital, Tirunelveli",Tirunelveli,Tamil Nadu,"Trivandrum Road, Palayamkotta"
+osm-node-6929263253,Sabeena Hospital,Tirunelveli,Tamil Nadu,"50-Ab/5, Ambai Road , Kulavanigarpuram"
+osm-node-6929359068,Bejan Singh Eye Hospital,Kanyakumari,Tamil Nadu,"# 2/1, 313 C, M.S. Road, Vettoornimadam, Kanyakumari, Nagercoil"
+osm-node-6929592135,Csi Jayaraj Annapackiam Mission Hospital,Tirunelveli,Tamil Nadu,"1-D/2,North Highground Road,Diocesan Office Campus,Palayamkootai"
+osm-node-6929592145,Balasundaram - Shyamala Hospital,Kanyakumari,Tamil Nadu,"287 A , Avvai Shanmugam Road, Ozhuginasery, Nagercoil"
+osm-node-6929625890,Babu Hospital,Kanyakumari,Tamil Nadu,Melpuram Pacode (Po)
+osm-node-6929665926,Ppk Hospital,Kanyakumari,Tamil Nadu,"3/34D, Main Road, Opposite C.S.I. Church Main Road, Marthandam"
+osm-node-6930048373,Vasantham Hospital,Kanyakumari,Tamil Nadu,"16-9/36-A, Near Municipal Office, Dennison Road, Nagercoil, Main Road"
+osm-node-6930351828,Chidambaram Hospital,Tirunelveli,Tamil Nadu,Navalady Road Tisaiyanvilai
+osm-node-6931211983,Dr.Morris Mathias Hospital,Kanyakumari,Tamil Nadu,"Dr.Mathias Nagar, Nagercoil"
+osm-node-6932102761,"Nirmala Hospital, Kanniyakumari",Kanyakumari,Tamil Nadu,Karungal P.O
+osm-node-6932139721,P.S.Medical Trust Hospital,Kanyakumari,Tamil Nadu,"2-1A, Near Ammankoil, Neyyoor, Puthuvilai"
+osm-node-6933010467,"James Hospital, Colachel",Kanyakumari,Tamil Nadu,"2-67/1, Near Anna Statue, Main Road, Colachel"
+osm-node-6933038491,J. K. Hospital,Kanyakumari,Tamil Nadu,"1- Sannathi Street, Krishnan Koil, Nagercoil"
+osm-node-6933038524,Irudayam Hospital,Kanyakumari,Tamil Nadu,"415/217A, Behind Maatu Chanthai, Nagercoil, Main Road"
+osm-node-6933038531,Irene Hospital,Kanyakumari,Tamil Nadu,"78-1-B, Derik Junction, Asaaripallam Road, Nagercoil, Medical College Road"
+osm-node-6933038568,Inba Hospital,Kanyakumari,Tamil Nadu,"K P Road Nagercoil , 11"
+osm-node-6933510840,Justin Hospital,Kanyakumari,Tamil Nadu,Main Road Kulasekaram Kulasekaram
+osm-node-6933510852,Joseph Sahayam Hospital,Kanyakumari,Tamil Nadu,"1/79/3, Ganesapuram Road, Chidambara Nagar, Kottar, Nagercoil"
+osm-node-6933558918,Shanthi Hospital,Kanyakumari,Tamil Nadu,"7/67C, Marthandam, Vettuvenni"
+osm-node-6933876216,Dr.Y.Mahadeva Iyers Sri Sarada Ayurvedic Hospital,Kanyakumari,Tamil Nadu,Derisanamcope
+osm-node-6933985865,"R.V. Hospital, Kanniyakumari",Kanyakumari,Tamil Nadu,"#25-25 D, Main Road,Near St. Joseph Mat. Hs School,Thirthuapuram"
+osm-node-6933997944,Agasthiyar Muni Child Care Centre,Kanyakumari,Tamil Nadu,"4/23C,Thazhakudy Road,Vellamadam"
+osm-node-6933998990,Shamroth Surgical Hospital,Kanyakumari,Tamil Nadu,"267, New Junction Karungal"
+osm-node-6934096558,Asha Surgical Centre,Kanyakumari,Tamil Nadu,"#16/1C, Palace Road ,Kalkulam"
+osm-node-6934214352,S A Catherine Booth Hospital,Kanyakumari,Tamil Nadu,"Nagercoil, Palamore Road, Vadasery"
+osm-node-6934230069,"Kasthuri Hospital, Tirunelveli",Tirunelveli,Tamil Nadu,"5/34, Sudalai Madasamy Koil Street Koodankulam"
+osm-node-6934267026,Annammal Hospital,Kanyakumari,Tamil Nadu,"Kuzhithurai, Kanyakumari"
+osm-node-6934267064,Annai Hospital,Kanyakumari,Tamil Nadu,"New Junction Karungal, Karungal"
+osm-node-6934267074,Annai Amaravathi Hospital,Tirunelveli,Tamil Nadu,"#153, Perumal Kovil St"
+osm-node-6934270995,Angel Heart Centre,Tirunelveli,Tamil Nadu,"Eden,10/1,Main Road, Shanthinagar, Opposite Manikoondu"
+osm-node-6934271005,Aananthi Hospital,Kanyakumari,Tamil Nadu,"Krishnam Coil, Vadiveeswaram Village, Ozhuginasery"
+osm-node-6934271019,Madhubala Hospital,Tirunelveli,Tamil Nadu,"122 , Kamarajpur Road ,Anbu Nagar"
+osm-node-6934271081,M.L. Hospital,Kanyakumari,Tamil Nadu,"M L Hospital, Rajakkamangalam Road, State Highway 46Punnai Nagar"
+osm-node-6934334076,C S I Bellpins Indrani Chelladurai Mission Hospital,Tirunelveli,Tamil Nadu,"Tiruchendur Road, Palayamkottai"
+osm-node-6934422523,Aaron Hospital,Kanyakumari,Tamil Nadu,"677/6-44/C1, Periyakadai Road Paloor, Karungal"
+osm-node-6934614631,Sharmila Hospital,Kanyakumari,Tamil Nadu,1-33/A/2 Poosasthan Villai Thingal Nagar Thingal Nagar
+osm-node-6935159759,Subam Hospitals,Kanyakumari,Tamil Nadu,"215, Opposite S.M.R.V. School, Vadasery , Nagercoil"
+osm-node-6935272566,Flemcy Gracy Hospital,Kanyakumari,Tamil Nadu,"17/82/2, Thicknamcode Po., Karingal Road"
+osm-node-6936287960,Trust Hospital,Kanyakumari,Tamil Nadu,"62A, Nagercoil, Court Road"
+osm-node-6936296999,Sankaralingam Hospital,Kanyakumari,Tamil Nadu,Chettikulam Jn.Nagercoil.-2
+osm-node-6936310640,Sudha Sunder Hospital,Kanyakumari,Tamil Nadu,"3/145B, Melaputheri, Melaputheri, Putheri Po., Balmore Road"
+osm-node-6936334917,Umar Hospital,Kanyakumari,Tamil Nadu,"North Car Street, Near Nagaraja Temple Nagercoil"
+osm-node-6936339712,Raja Hospital,Tirunelveli,Tamil Nadu,"21, Svk Chekkad St, Pettai"
+osm-node-6936339722,Radha Krishnan Hospital,Kanyakumari,Tamil Nadu,Market Junction
+osm-node-6936359893,Thiraviam Orthopaedic Hospital,Kanyakumari,Tamil Nadu,"2/191, Tirunelveli, Main Road, Therekal Puthoor, Thirupathi Saram Post"
+osm-node-6936359978,"Kumar Hospital, Kanniyakumari",Kanyakumari,Tamil Nadu,"Mandi, Thuckalay, Kanyakumari"
+osm-node-6936380669,Royal Hospital For Children,Tirunelveli,Tamil Nadu,"2nd Sharon Street, Ngo Colony"
+osm-node-6936416551,Dr Velan Memorial Hospital,Tirunelveli,Tamil Nadu,"Vijayapathy Road, Radhapuram Nellai"
+osm-node-6936426589,Devi Hospital,Tirunelveli,Tamil Nadu,District Science Centre Road Kokkirakulam
+osm-node-6936631018,A.J. Hospital,Kanyakumari,Tamil Nadu,Mission Compound
+osm-node-6936677070,Selvan Hospital,Tirunelveli,Tamil Nadu,"1-A, Hameempuram North Street, Melapalayam"
+osm-node-6936695132,"Vijaya Hospital, Kanniyakumari",Kanyakumari,Tamil Nadu,"4/164 A, Main Road"
+osm-node-6936695184,Willam Hospital,Kanyakumari,Tamil Nadu,252 Vetoornimadam Nagercoil Nagercoil
+osm-node-6936695216,Subramania Pillai Memorial Hospital,Kanyakumari,Tamil Nadu,"Theroor, Suchindrum, Agasteeswaram"
+osm-node-6936708069,"Sms Hospital, Tirunelveli",Tirunelveli,Tamil Nadu,"No.28, Sivan North Car Street, Palayamkottsi"
+osm-node-6936709015,Sigma Hospital,Kanyakumari,Tamil Nadu,"14/32A, Changai, Kanjiracode, Sigma Hospital"
+osm-node-6936709025,Sri Sakthi Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-6936709030,Siva Hospital,Kanyakumari,Tamil Nadu,West Coast Road
+osm-node-6936709126,"Krishna Hospital, Tirunelveli",Tirunelveli,Tamil Nadu,No 4 North High Ground Road Palayamkottai Palayamkottai
+osm-node-6936744366,Sam Hospital,Kanyakumari,Tamil Nadu,"#29/1 -172 , College Road"
+osm-node-6936845824,Samuvel Hospital,Kanyakumari,Tamil Nadu,"9-23A, Opp. Post Office, Neyyoor, Nagercoil Road"
+osm-node-6936971157,Kani Hospital,Tirunelveli,Tamil Nadu,"180,Chermadevi Road,Pettai"
+osm-node-6937079826,Pauls Hospital,Kanyakumari,Tamil Nadu,"11//61, Kuzhithurai, Main Road"
+osm-node-6937268472,"Sankar Hospital, Tirunelveli",Tirunelveli,Tamil Nadu,"24/49-B, V.K.Road"
+osm-node-6937633987,Saradha Hospital,Kanyakumari,Tamil Nadu,"54A, Vadasery, Nagercoil, Near SMRV.School"
+osm-node-6958004285,Ruckmoni Memorial Devi Hospital,Thiruvananthapuram,Kerala,"Ponnambi Vellarada , Vellarada"
+osm-node-7160456286,Sushrusha Hospital,Kanyakumari,Tamil Nadu,"25A, Nagercoil, Kalliyancaud Junction"
+osm-node-7210861826,Usha Hospital,Kanyakumari,Tamil Nadu,"58F, Aralvaoimozhy, Main Road"
+osm-node-7210920541,Lakshmi Madhavan Hospital,Tirunelveli,Tamil Nadu,"4A, Near Tnstc Depo, Vannarpettai, North Bye Pass Road"
+osm-node-7213437236,"Mathura Scan Centre, Nagercoil",Kanyakumari,Tamil Nadu,"Kottar-Parvathipuram Rd, Weavers Colony, Nagercoi"
+osm-node-7213437237,Thilagaram Orthopaedic Hospital,Kanyakumari,Tamil Nadu,"Kottar-Parvathipuram Rd, Pleasant Nagar"
+osm-node-7249356826,Csi Bellpins Indrani Chelladurai Mission Hospital,Tirunelveli,Tamil Nadu,"Samathanapuram Road, Palayamkottai, Tirunelveli"
+osm-node-7249356834,"Government Hospital, Sokkalal",Tirunelveli,Tamil Nadu,"Eb Office, Anna Nagar, Alangulam Road"
+osm-node-7249356845,J.K.Hospital,Tirunelveli,Tamil Nadu,"1/59A, Near Phc,Reddiyarpatti, Reddiyarpatti, Vadabagam Street"
+osm-node-7249356860,Sugam Hospital,Tirunelveli,Tamil Nadu,"55-C, Near Bus Stand, Kalakad, Senayar Street"
+osm-node-7249356877,"Government Hospital, Ambasamudram",Tirunelveli,Tamil Nadu,"Solaipuram, Ambasamudram"
+osm-node-7249356883,Muthamil Hospital,Tirunelveli,Tamil Nadu,"Near Palai Bus Stand, Palayamkottai, Tvm Road"
+osm-node-7249356892,Sudharson Platinum Hospitals,Tirunelveli,Tamil Nadu,"Kailash Nagar, Vannarpettai, Tirunelveli"
+osm-node-7249356897,Thanam Hospital,Tirunelveli,Tamil Nadu,"81/2B, Near Old Bustand, Kalakad, V.Puram"
+osm-node-7249356898,Jeyarathna Hospital,Tirunelveli,Tamil Nadu,"3, Kurukkuthurai Road, Near Arunagiri Theatre, Opposite Ttd Information Center, Tirunelveli Town, Kuruvukulam Road"
+osm-node-7249356904,"Government Hospital, Reddiarpatti",Tirunelveli,Tamil Nadu,"Ph-312, Panchayat Union Office, Reddiarpatti, Sivanthipatti Road"
+osm-node-7249356917,Veeravanallur Government Hospital,Tirunelveli,Tamil Nadu,"Veeravanallur PHC, Near St. Joseph Cherch, Veeravanallur, Ambai Main Road"
+osm-node-7249356920,"Government Hospital, Cheranmahadevi",Tirunelveli,Tamil Nadu,"Near Bus Stand, Cheranmahadevi, Vadakku Mettu Theru"
+osm-node-7249356934,Veema Hospital,Tirunelveli,Tamil Nadu,"32/3, Near Old Bus Stand, Kalakad, N.M.V Koil St"
+osm-node-7249356935,Manakaavalam Pillai Government Hospital,Tirunelveli,Tamil Nadu,"NH 7A, Palayamkottai, Tirunelveli"
+osm-node-7249356950,Peace Health Centre,Tirunelveli,Tamil Nadu,"48.H/5, Near New Bus Stand, Palayamkottai, South By Pass Road;#48, H/5, Bye - Pass Road,New Bus Stand View"
+osm-node-7249356959,Pettai Government Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-7249356963,"Government Hospital, Melapalayam",Tirunelveli,Tamil Nadu,"Government Hospital Melapalayam, Near Municipality Office, Melapalayam, Abdhulkalam Asath Road"
+osm-node-7249356971,"Government Hospital, Vadakupappankulam",Tirunelveli,Tamil Nadu,"2/36A, Tearadi Near, Vadakku Pappankulam, South Street"
+osm-node-7249356982,Gomathy Hospital,Tirunelveli,Tamil Nadu,Kallidaikurchi
+osm-node-7249356990,"Vickramasingapuram,Government Hospital",Tirunelveli,Tamil Nadu,"Vikramasingapuram PHC, Liabrery, V.K.Puram, Papanasam Main Road"
+osm-node-7249361564,Sree Mookambika Cancer Centre,Kanyakumari,Tamil Nadu,"Near Market, Kulasekaram Post, Main Road"
+osm-node-7249361565,PPM Hospital,Kanyakumari,Tamil Nadu,"3-, Near Police Quarters, Rajakkamangalam, Colachel Road"
+osm-node-7249361567,Asha Hospital,Kanyakumari,Tamil Nadu,"Near Siva Temple, Place Road, Thuckalay"
+osm-node-7249361571,Renuga Hospital,Kanyakumari,Tamil Nadu,"Kottar, Nagercoil, Ethamozhi Road"
+osm-node-7249361572,Amala Hospital,Kanyakumari,Tamil Nadu,"National Highway 47, Pm Church"
+osm-node-7249361573,Dennis Hospital,Kanyakumari,Tamil Nadu,Azahiamandapam
+osm-node-7249361574,Valliyur Government Hospital,Tirunelveli,Tamil Nadu,"Near Samathuvapuram., Valliyur, Via Rajapudhur"
+osm-node-7249361575,"Government Hospital, Navaladi",Tirunelveli,Tamil Nadu,"Near Indian Oil In Vijay Petroleum, Navaladi"
+osm-node-7249361576,"Government Hospital, Kulaseram",Kanyakumari,Tamil Nadu,"Sf6/1, Kulasekaram, Main Road"
+osm-node-7249361578,Rani Hospital,Tirunelveli,Tamil Nadu,"10-B, Near Anna Statue, Kalakad, Bus Stand Road"
+osm-node-7249361580,Binu Medical Centre,Kanyakumari,Tamil Nadu,"Near Irumbily Junction, Reethapuram, Colachel, Karungal Road"
+osm-node-7249361583,Subam Hospital,Kanyakumari,Tamil Nadu,"19/108/9, Thuvaramkadu, Thuvaramkadu, Thittuvilai Po., Main Road"
+osm-node-7249361584,Chandriga Hospital,Kanyakumari,Tamil Nadu,"266/43-1, Near Duthie School, Duthie School Junction, Nagercoil, Court Road"
+osm-node-7249361585,SJ. Hospital,Kanyakumari,Tamil Nadu,"2/94B, Aruguvilai, Nagercoil Po., Cbh Road"
+osm-node-7249361588,Annai Theresa Hospital,Kanyakumari,Tamil Nadu,"Pattakasalianvilai Rd, Maravankudieruppu"
+osm-node-7249361591,Aaditya Hospital,Kanyakumari,Tamil Nadu,"95-43, Chettikulam Junction, Nagercoil, Pwd. Road."
+osm-node-7249361592,"Government Hospital, Karungal",Kanyakumari,Tamil Nadu,Kurumpanai - Karungal Road. Ulaganvillai
+osm-node-7249361596,"Vadakkankulam,Government hospital",Tirunelveli,Tamil Nadu,"Near Tamilnadu Mercandile Bank, Vadakkankulam, Radhapuram Road"
+osm-node-7249361600,Carolin John Hospital,Kanyakumari,Tamil Nadu,"20-1-A, Near Concordia School, Asaripallam Road, Nagercoil, Medical College Road"
+osm-node-7249361605,"Government Hospital, Nanguneri",Tirunelveli,Tamil Nadu,"Near Police Station, Nanguneri"
+osm-node-7249361606,Lakshmi Hospital,Kanyakumari,Tamil Nadu,Vettunimadam
+osm-node-7249361607,"Government Hospital, Radhapuram",Tirunelveli,Tamil Nadu,"Radhapuram Government Hospital, Near Bus Stand, Radhapuram, Main Road"
+osm-node-7249361610,"Government Hospital, Kuttakuzhi",Kanyakumari,Tamil Nadu,Powdikonam
+osm-node-7249361611,Jeppiaar Remibai Hospital,Kanyakumari,Tamil Nadu,"Near Government High School, Eraniel Road, Moonkilvilai, Kalpadi"
+osm-node-7249361612,Vattavilai Government Hospital,Kanyakumari,Tamil Nadu,"Vattavilai, Nagercoil"
+osm-node-7249361614,Rajalekshmi Hospital,Kanyakumari,Tamil Nadu,"38/1, Beach Road, Nagercoil, Erulappapuram Junction"
+osm-node-7249361615,David Hospital,Kanyakumari,Tamil Nadu,"Kulasekharam Thuckalay Rd, Kulasekharam"
+osm-node-7249361616,Ramya Hospital Velladichivilai,Kanyakumari,Tamil Nadu,"68/1, Kottar, Nagercoil, Parakkai Road"
+osm-node-7249361617,Prakash Hospital,Kanyakumari,Tamil Nadu,"9//86, Villukury & Po., Main Road"
+osm-node-7249361621,Latha Hospital,Kanyakumari,Tamil Nadu,"Beach Rd, Udhayamarthandam, Nagercoil"
+osm-node-7249361622,A.M Hospital,Kanyakumari,Tamil Nadu,"Eraniel, Opp.Thotikattu Amman Temple, Authivilai"
+osm-node-7249361627,Padhmanabapuram Government Hospital,Kanyakumari,Tamil Nadu,"Sf A4/1, Government Hr Sec School, Padmanabapuram, Main Road"
+osm-node-7249361629,Kandaswamy Hospital,Kanyakumari,Tamil Nadu,"Kottaram, East Road"
+osm-node-7249361634,"Government Hospital, Kuzhithurai",Kanyakumari,Tamil Nadu,"Main Road, Nh47, Marthandam"
+osm-node-7249361635,"Government Hospital, Koodangulam",Tirunelveli,Tamil Nadu,"2/167, North Street, Kudankulam"
+osm-node-7249361636,Dr.Sivarajan Memorial Maternity Hospital,Kanyakumari,Tamil Nadu,"10/1C2, Asraamam, Suchindrum, Main Road"
+osm-node-7249361637,Bethesda Hospital,Kanyakumari,Tamil Nadu,"Opp. Sbi, Distillary Road,Nagercoil, Distillary Road."
+osm-node-7249361638,"Government Hospital, Arumanai",Kanyakumari,Tamil Nadu,"Kaliyal Road, Arumanai, Nediyasalai"
+osm-node-7249361641,Perinba Hospital,Kanyakumari,Tamil Nadu,"16-180, Near Fire Station, Kulasekaram Post, Kulasekaram - Thuckalay Road"
+osm-node-7249361642,Rajam Hospital,Kanyakumari,Tamil Nadu,"Near Medl.College, Asaripallam, Asaripallam, Main Road"
+osm-node-7249361646,"Government Hospital, Eruvadi",Tirunelveli,Tamil Nadu,"Near Eruvadi Police Station, Eruvadi, Thirukkurungudi Road"
+osm-node-7249361648,Valliammai Achi Hospital,Kanyakumari,Tamil Nadu,"17-72-A, Lutheran Church, Kaliyal Po, Kaliyal - Kodayar Road"
+osm-node-7249361649,Prasadh Hospital,Kanyakumari,Tamil Nadu,"17/41, Main Road, Colachel Po., Main Road"
+osm-node-7249361652,Mahalekshmi Hospital,Kanyakumari,Tamil Nadu,"Near Collectorate, Nagercoil, Kp.Road"
+osm-node-7249361657,Csi Hospital. Nagercoil,Kanyakumari,Tamil Nadu,"Joshua St, Vettunimadam"
+osm-node-7249361658,Idroos Hospital,Kanyakumari,Tamil Nadu,"Main Road, Main Road, Thittuvilai & Po., Balmore Road"
+osm-node-7249361660,Sivanthi Hospital,Kanyakumari,Tamil Nadu,"5/1A, Kanniyakumari, Vivekanandhapuram Junction"
+osm-node-7249361661,"Csi Hospital, Marthandam",Kanyakumari,Tamil Nadu,"Kanyakumari District, Marthandam"
+osm-node-7249361662,Blessing Hospital,Kanyakumari,Tamil Nadu,"29/10A1, Chenthooran Nagar, Beach Road, Nagercoil"
+osm-node-7249361665,"Csi Hospital, Kulasekeram",Kanyakumari,Tamil Nadu,"1-173, Nagacode, Kulasekaram, Main Road"
+osm-node-7249361666,Sindhu Hospital,Kanyakumari,Tamil Nadu,"Nagercoil, Ngo Colony"
+osm-node-7249361668,Rodrigues Hospital,Kanyakumari,Tamil Nadu,"Kulasekharam, Kanyakumari, Sh-90, Marthandam Pechiparai Road"
+osm-node-7249361669,Mother Therese Hospital,Kanyakumari,Tamil Nadu,"Melaramanputhoor, Nagercoil, Melaramanputhoor."
+osm-node-7249361670,"Government Hospital, Seynamvilai",Kanyakumari,Tamil Nadu,"Seynamvilai, Bethelpuram Post"
+osm-node-7249361673,Ganesamony Hospital,Kanyakumari,Tamil Nadu,"Nagercoil, Hindu College Road"
+osm-node-7249361676,"Government Hospital, Colachal",Kanyakumari,Tamil Nadu,"Sf K1/31, Colacheal, Thingalnager Road"
+osm-node-7249361677,"Government Taluk Headquarters Hospital, Boothapandy",Kanyakumari,Tamil Nadu,"Sf 199/11, Near Police Station, Boothapandy, Main Road"
+osm-node-7249361678,S.R.Hospital,Kanyakumari,Tamil Nadu,"28--2, Near Perumal Koil., Thuckalay, Perumal Koil Road"
+osm-node-7249361686,MJ Hospital,Kanyakumari,Tamil Nadu,"Near Bejansingh Eye Hospital, Vetturnimadam, Nagercoil Po., Tvm.Road"
+osm-node-7482078747,Primary Health Centre Chemboor,Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-node-7489377478,Family Health centre Mayam,Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-node-7733154052,Deya Homeo Hospital,Thiruvananthapuram,Kerala,Vellarada
+osm-node-7733154057,SP Multi Speciality Hospital,Thiruvananthapuram,Kerala,Parassala
+osm-node-7843768404,Mohindeen Hospital,Tirunelveli,Tamil Nadu,Cheranmahadevi
+osm-node-7843768407,Nimrate Hospitam,Tirunelveli,Tamil Nadu,Kilakadayam
+osm-node-7843768408,Elayaraja Orthopaedic Hospital,Tirunelveli,Tamil Nadu,Kallidaikurchi
+osm-node-7843768409,Arun Hospital,Tirunelveli,Tamil Nadu,Vickramasingapuram
+osm-node-7843768410,Kanna Hospital,Tirunelveli,Tamil Nadu,Kallidaikurchi
+osm-node-7843768411,Nimrod Hospital,Tirunelveli,Tamil Nadu,Kadayam
+osm-node-7843768412,Chandra Nursing Home,Tirunelveli,Tamil Nadu,Vickramasingapuram
+osm-node-7843768413,Ayya Kovil,Tirunelveli,Tamil Nadu,Pappakudi
+osm-node-7843768415,Precision Dental Clinic,Tirunelveli,Tamil Nadu,Sankarnagar
+osm-node-7843768417,Aviztham Siddha Hospital,Tirunelveli,Tamil Nadu,"Dana, Papanasam"
+osm-node-7843768418,Myopathy Hospital,Tirunelveli,Tamil Nadu,Pillaiyarkulam
+osm-node-7843768419,Vaigarai Homeopathy Hospital and Research Centre,Tirunelveli,Tamil Nadu,"Tharuvai, Tirunelveli"
+osm-node-7843768421,Government Hospital,Tirunelveli,Tamil Nadu,Pillaiyarkulam
+osm-node-7843768424,Swami Sivananda Centenary Charitable Hospital,Tirunelveli,Tamil Nadu,Pattamadai
+osm-node-7843768425,Saro Hospital,Tirunelveli,Tamil Nadu,"Thenkalam Road, Venkalapottal"
+osm-node-7843768426,Pandian Hospital,Tirunelveli,Tamil Nadu,"New Colony, Ambasamudram"
+osm-node-7843768427,Raaja Hospital,Tirunelveli,Tamil Nadu,"Vaniga Vaisiyer, Tirunelveli"
+osm-node-7843768429,Lakshmi Hospital,Tirunelveli,Tamil Nadu,Veeravanallur
+osm-node-7843768431,BMK Siddha Hospital,Tirunelveli,Tamil Nadu,"Pallivasal, Cheranmahadevi"
+osm-node-7843768432,Azeez Hospital,Tirunelveli,Tamil Nadu,Ambasamudram
+osm-node-7843768437,Subhalakshmi Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu, 627425"
+osm-node-7843768440,Dhanvantri Hospital,Tirunelveli,Tamil Nadu,Veeravanallur
+osm-node-7843768442,Aravind Eye Care Hospital,Tirunelveli,Tamil Nadu,Kallidaikurchi
+osm-node-7843768445,Sugam Hospital,Tirunelveli,Tamil Nadu,Kadayam
+osm-node-7843768446,ESI Hospital,Tirunelveli,Tamil Nadu,Sankarnagar
+osm-node-7843768450,Damayanthi Hospital,Tirunelveli,Tamil Nadu,Kallidaikurchi
+osm-node-7843768451,Anandha Jothi Hospital,Tirunelveli,Tamil Nadu,Ambasamudram
+osm-node-7843768453,Rajathiran Hospital,Tirunelveli,Tamil Nadu,Sankarnagar
+osm-node-7843768456,Sakthi Nursing Home,Tirunelveli,Tamil Nadu,"Solaipuram, Ambasamudram"
+osm-node-7843768457,"Anbu Hospital,",Tirunelveli,Tamil Nadu,Kadayam
+osm-node-7843768460,Kumarasamy Hospital,Tirunelveli,Tamil Nadu,Veeravanallur
+osm-node-7843768461,Sigaram Siddha Hospital,Tirunelveli,Tamil Nadu,Kallidaikurchi
+osm-node-7843768463,Indra Hospital,Tirunelveli,Tamil Nadu,Cheranmahadevi
+osm-node-7843768464,Pushpam Memorial Hospital,Tirunelveli,Tamil Nadu,Mukkudal
+osm-node-7843768467,Nellai Test Tube Baby Hospital,Tirunelveli,Tamil Nadu,"Pettai, Tirunelveli"
+osm-node-7843768468,Krishna Hospital,Tirunelveli,Tamil Nadu,Mukkudal
+osm-node-7843768470,Kaithe Millath Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7843768471,ESI Hospital,Tirunelveli,Tamil Nadu,Vickramasingapuram
+osm-node-7843768474,Chandra Sekar Hospital,Tirunelveli,Tamil Nadu,Vickramasingapuram
+osm-node-7843768475,Jessie Eye Hospital,Tirunelveli,Tamil Nadu,Ambasamudram
+osm-node-7843768476,Vidivelli Hospitals,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7843768478,Dr. Muthukumar Hospital,Tirunelveli,Tamil Nadu,Kallidaikurchi
+osm-node-7843768479,Sankar Hospital,Tirunelveli,Tamil Nadu,Sankarnagar
+osm-node-7843768480,Maris Siddha Hospltal,Tirunelveli,Tamil Nadu,Kadayam.
+osm-node-7843768481,Kerala Arogya Ayurveda Panchakarama Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu, 627401"
+osm-node-7843768484,Government Hospital,Tirunelveli,Tamil Nadu,Pattamadai
+osm-node-7843768485,Dr. Sankaranarayanan Hospital,Tirunelveli,Tamil Nadu,Ambasamudram
+osm-node-7843768486,Santha Hospital,Tirunelveli,Tamil Nadu,"Solaipuram, Ambasamudram"
+osm-node-7843768489,Thilaks Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7843768490,IRK Siddha Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7844921862,Koliyankulam Hospital,Tirunelveli,Tamil Nadu,Dhanakkarkulam
+osm-node-7844921863,Thangaraj ENT Hospitals,Tirunelveli,Tamil Nadu,Eruvadi
+osm-node-7844921864,Uma Hospital,Kanyakumari,Tamil Nadu,"Maharajapuram, Anjugramam"
+osm-node-7844921865,Sri Kumar Hospital,Tirunelveli,Tamil Nadu,Eruvadi
+osm-node-7844921866,The Dohnavur Fellowship,Tirunelveli,Tamil Nadu,Dohnavur
+osm-node-7844921867,Aysha Hospital,Tirunelveli,Tamil Nadu,Idaiyankulam
+osm-node-7844921868,Rose Children Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu, 627657"
+osm-node-7844921869,Shobha Hospital,Tirunelveli,Tamil Nadu,Thisayanvilai
+osm-node-7844921870,Madhumitha Hospital,Tirunelveli,Tamil Nadu,"Yadavar, Valliyur"
+osm-node-7844921872,Ezhil Siddtha Hospital,Tirunelveli,Tamil Nadu,Kalakkad
+osm-node-7844921874,Annan Hospital,Tirunelveli,Tamil Nadu,Kallikulam
+osm-node-7844921875,Vivek Hospital,Tirunelveli,Tamil Nadu,Panakudi
+osm-node-7844921876,Government Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7844921877,Al Hudha Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu, 627103"
+osm-node-7844921879,Prakash Hospital,Tirunelveli,Tamil Nadu,Karankadu
+osm-node-7844921881,Chokkalingam Hospital,Tirunelveli,Tamil Nadu,Kalakkad
+osm-node-7844921883,Luke Hospital,Tirunelveli,Tamil Nadu,Maruthakulam
+osm-node-7844921886,Thambi Hospital,Tirunelveli,Tamil Nadu,"Kalakkadu, Tirunelveli"
+osm-node-7844921888,Salom Hospital,Tirunelveli,Tamil Nadu,Parpanathapuram
+osm-node-7844921889,Balaji Hospital,Tirunelveli,Tamil Nadu,"Main Road, Malappuram, Valliyur"
+osm-node-7844921891,Vivekanada Masonic Hospital,Kanyakumari,Tamil Nadu,Kanyakumari
+osm-node-7844921892,Nalamthaa Siddha Hospital,Tirunelveli,Tamil Nadu,Valliyur
+osm-node-7844921893,VP Hospital,Tirunelveli,Tamil Nadu,Thisayanvilai
+osm-node-7844921894,G.S Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu, 629702"
+osm-node-7844921896,Karpagam Hospital,Tirunelveli,Tamil Nadu,"Tisaiyanvilai, Thoothukudi, Tuticorin"
+osm-node-7844921897,AJ Hospital,Tirunelveli,Tamil Nadu,"Kalakkad, Tirunelveli"
+osm-node-7844921898,Government Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7844921899,Chithambaranathan Hospital,Kanyakumari,Tamil Nadu,"Maharajapuram, Anjugramam"
+osm-node-7844921901,Jose Hemalatha Hospital,Tirunelveli,Tamil Nadu,Panakudi
+osm-node-7844921902,GM Hospital,Tirunelveli,Tamil Nadu,Kallikulam
+osm-node-7844921903,Bharath Hospital,Tirunelveli,Tamil Nadu,Anjugramam
+osm-node-7844921904,Government Hospital,Kanyakumari,Tamil Nadu,"Kanahappapuram, Anjugramam"
+osm-node-7844921905,Prem Hospital,Tirunelveli,Tamil Nadu,"Malappuram, Valliyur"
+osm-node-7844921908,Chellammal Hospital,Kanyakumari,Tamil Nadu,Anjugramam
+osm-node-7844921910,Dohnavur Fellowship Hospital,Tirunelveli,Tamil Nadu,Dohnavur
+osm-node-7844921911,CSI Immanuel Mission Hospital,Tirunelveli,Tamil Nadu,Idaiyangudi
+osm-node-7844921912,Parvathy Nursing Home,Tirunelveli,Tamil Nadu,Kalakkad
+osm-node-7844921913,Deivanayagam Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu, 629702"
+osm-node-7844921914,St.Lourdes Hospital,Tirunelveli,Tamil Nadu,Idinthakarai
+osm-node-7844921915,G.K Hospital,Tirunelveli,Tamil Nadu,Panakudi
+osm-node-7844921916,J.A.P Hospital,Tirunelveli,Tamil Nadu,Chettikulam
+osm-node-7844921917,Bejan Singh Eye Hospital,Tirunelveli,Tamil Nadu,"Malappuram, Valliyur"
+osm-node-7844921918,King David Hospital,Tirunelveli,Tamil Nadu,Valliyur
+osm-node-7844921920,Dr. Jeganathan Hospital,Tirunelveli,Tamil Nadu,"Malappuram, Valliyur"
+osm-node-7844921921,SCAD Hospital,Tirunelveli,Tamil Nadu,Ponnakudi
+osm-node-7844921922,Madhumita Hospital,Tirunelveli,Tamil Nadu,Valliyur
+osm-node-7844921924,Suham Hospital,Tirunelveli,Tamil Nadu,Valliyur
+osm-node-7844921925,Shanthi Hospital,Tirunelveli,Tamil Nadu,"Idaiyangudi, Thisayanvilai"
+osm-node-7844921926,St.Thomas Hospital,Tirunelveli,Tamil Nadu,Vaddakkankulam
+osm-node-7844921929,Rajaram Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu, 629702"
+osm-node-7844921930,BBTCL Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu, 627420"
+osm-node-7844921933,Armuga Nainar Hospital,Tirunelveli,Tamil Nadu,Kalakkad
+osm-node-7844921938,Rani Physiotherapy Hospital,Tirunelveli,Tamil Nadu,Thisayanvilai
+osm-node-7844921940,Dr. Ajith Hospital,Tirunelveli,Tamil Nadu,Thisayanvilai
+osm-node-7844921941,Dhanam Maternity Hospital,Tirunelveli,Tamil Nadu,Kalakkad
+osm-node-7844921942,Easwari Nursing Home,Tirunelveli,Tamil Nadu,Valliyur
+osm-node-7847045736,Sri Kala Ayurvedic and Siddha Hospital,Tirunelveli,Tamil Nadu,"Maharaja Nagar, Tirunelveli"
+osm-node-7847045738,Maya Hospital,Tirunelveli,Tamil Nadu,"Maharaja Nagar, Tirunelveli"
+osm-node-7847045739,RSP Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7847045740,Kumar Hospital,Tirunelveli,Tamil Nadu,"Vasantha Nager, Tirunelveli"
+osm-node-7847045742,Jayakumar Hospital,Tirunelveli,Tamil Nadu,"Raja Nagar, Melapalayam, Tirunelveli"
+osm-node-7847045744,Sri Devi Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu, 627001"
+osm-node-7847045747,Tirunelveli Multi-Speciality Hospital,Tirunelveli,Tamil Nadu,"Maharaja Nagar, Tirunelveli"
+osm-node-7847045748,Sri Guru Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7847045749,Government Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847045752,Jeni Hospital,Tirunelveli,Tamil Nadu,"Shanthi Nagar, Palayamkottai, Tirunelveli"
+osm-node-7847045753,Akbar Hospital,Tirunelveli,Tamil Nadu,"Lalugapuram, Nellai Nagaram, Tirunelveli"
+osm-node-7847045755,Sathya Hospital,Tirunelveli,Tamil Nadu,"Kodeeswaran Nagar, Tirunelveli"
+osm-node-7847045759,Sree Vijaya Children's Hospital,Tirunelveli,Tamil Nadu,"Hameempuram, Raja Nagar, Tirunelveli"
+osm-node-7847045761,K.G. Hospital,Tirunelveli,Tamil Nadu,"Sripuram, Tirunelveli"
+osm-node-7847045762,Anam Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7847045763,BMK Siddha Hospital,Tirunelveli,Tamil Nadu,V.M.Chatram
+osm-node-7847045767,Orange Hospital,Tirunelveli,Tamil Nadu,"Kamaraj Nagar, Tirunelveli"
+osm-node-7847045769,Mother Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847045770,St. Paull's Hospital,Tirunelveli,Tamil Nadu,"Melapalayam, Tirunelveli"
+osm-node-7847045771,Venkateswara Hospital,Tirunelveli,Tamil Nadu,"Velavar Colony, Maharaja Nagar, Tirunelveli"
+osm-node-7847045772,Nagarpura Aramba Sugathara Nilayam,Tirunelveli,Tamil Nadu,"Meenakshipuram, Tirunelveli"
+osm-node-7847045773,Crescent Hospital,Tirunelveli,Tamil Nadu,"Raja Nagar, Melapalayam, Tirunelveli"
+osm-node-7847045774,Dr. Allapitchai Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847045775,Iswarya Fertility Hospital,Tirunelveli,Tamil Nadu,"Perumalpuram, Vasantha Nagar, Tirunelveli"
+osm-node-7847045776,Diawin Multi Speciality Siddha Hospital,Tirunelveli,Tamil Nadu,"Vasanth Nagar, Tirunelveli"
+osm-node-7847045777,Narayana Heart Centre,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847045783,Ganesh Sankar Hospital,Tirunelveli,Tamil Nadu,"Meenakshipuram, Tirunelveli"
+osm-node-7847045785,Shifa Eye Hospital,Tirunelveli,Tamil Nadu,Meenakshipuram
+osm-node-7847045787,Muthu Hospital,Tirunelveli,Tamil Nadu,"Kulavanigarpuram, Tirunelveli"
+osm-node-7847045790,Ramasamy Memorial Government Hospital,Tirunelveli,Tamil Nadu,"Lalugapuram, Nellai Nagaram, Tirunelveli"
+osm-node-7847045792,Gokul Hospital,Tirunelveli,Tamil Nadu,"KTC Nagar, Tirunelveli"
+osm-node-7847045793,Prem Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7847045794,Rhock Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7847045796,Annai Indira Gandhi Memorial Trust,Tirunelveli,Tamil Nadu,"Perumalpuram, Vasantha Nager, Tirunelveli"
+osm-node-7847045797,Sri Vishnupriya Multi-Speciality Hospital,Tirunelveli,Tamil Nadu,"Rahmath Nagar, Palayamkottai, Tirunelveli"
+osm-node-7847045799,RJR Herbal Hospitals,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu, 627001"
+osm-node-7847045800,Rathinam Hospital,Tirunelveli,Tamil Nadu,"Kokkirakulam, Tirunelveli"
+osm-node-7847045801,ARC Fertility Hospital,Tirunelveli,Tamil Nadu,"Perumalpuram, Tirunelveli"
+osm-node-7847045802,Chella Suriya Hospital,Tirunelveli,Tamil Nadu,Tirunelveli
+osm-node-7847111677,Ortho Cure Hospital,Tirunelveli,Tamil Nadu,"Kokkirakulam, Tirunelveli"
+osm-node-7847111684,Seed Trust Siddha Hospital,Tirunelveli,Tamil Nadu,"Kattnayakan, Palayamkottai, Tirunelveli"
+osm-node-7847111686,ESI Hospital,Tirunelveli,Tamil Nadu,"Kailash Nagar, Vannarpettai, Tirunelveli"
+osm-node-7847111690,Adam Ali Hospital,Tirunelveli,Tamil Nadu,"Azhagu Muthu Nagar, Tirunelveli"
+osm-node-7847111691,Syed Hospital,Tirunelveli,Tamil Nadu,"Thachanallur, Tirunelveli"
+osm-node-7847111692,Jai Ayush Siddha Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847111694,Ramabhai Ponnudurai Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847111695,Dr. Velayudhan Pillai Hospital,Tirunelveli,Tamil Nadu,"Kailash Nagar, Vannarpettai, Tirunelveli"
+osm-node-7847111697,Dr. V. Ganapathi Sidha Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu, 627001"
+osm-node-7847111700,SMS Hospital,Tirunelveli,Tamil Nadu,"Kailash Nagar, Vannarpettai, Tirunelveli"
+osm-node-7847111707,V Care Hair Care Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847111710,Chendhur Cardiac Centre & Multi Speciality Hospital,Tirunelveli,Tamil Nadu,"Vannarpettai, Tirunelveli"
+osm-node-7847111711,Gem Head and Neck Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847111715,Allapitchi Siddha Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847111721,Mangala Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847111733,P.S. Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847111735,Thanvanthri Hospital,Tirunelveli,Tamil Nadu,"Vannarpettai, Tirunelveli"
+osm-node-7847111738,Adamali Hosptial,Tirunelveli,Tamil Nadu,"Thachanallur, Tirunelveli"
+osm-node-7847111739,Muthu Damian Hospital,Tirunelveli,Tamil Nadu,"Kattnayakan, Palayamkottai, Tirunelveli"
+osm-node-7847111740,Paul Hospital,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-7847111741,Nivya Hospitals,Tirunelveli,Tamil Nadu,"Barani Nagar, Tirunelveli"
+osm-node-7847111742,Thambi Hospital Skin Specialist,Tirunelveli,Tamil Nadu,"Palayamkottai, Tirunelveli"
+osm-node-8843848411,"Raja Hospital,Tholady",Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-8995195329,Family Health Centre Kunnathukal,Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-node-8995195331,CHC Vellarada,Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-node-9123507902,"Veterinary Hospital,Karakonam",Thiruvananthapuram,Kerala,"kannumamood road, Neyattinkara, Tirunelveli, Tamil Nadu, 695504"
+osm-node-9195829245,Dr. Sivaraman Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-10564214475,Arokiya Annai Children Hospital,Kanyakumari,Tamil Nadu,"65, Salem - Kochi - Kanyakumari Road, Tirunelveli, Tamil Nadu"
+osm-node-11115695257,PHARMACOLOGY DEPARTMENT Hospital,Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-node-11535743843,ISOS Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-12046426760,Sundara Multi Speciality Dental Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-12536345242,The Eye Foundation Eye Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-13607099889,Sneka Mind Care Centre,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-13889305897,Dr. Bose Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-node-13889327801,Vamsam Hospital & Fertility Centre,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-way-204553710,R S P Cardio Thoracic Research Centre,Tirunelveli,Tamil Nadu,"# 8,9,10 Sivapuram Street, Tirunelveli Junction"
+osm-way-204555695,"Lakshmi Hospitals, Tirunelveli",Tirunelveli,Tamil Nadu,"Madras Road, Opposite Ram Theatre"
+osm-way-254606536,Dr Kumaraswami Health Centre,Kanyakumari,Tamil Nadu,P B No: 7 Perumal Puram Kottaram (Post)
+osm-way-254607206,Govt Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-way-254609326,"Government Hospital, Agasteeswaram",Kanyakumari,Tamil Nadu,"Near Post Office, Agasteeswaram"
+osm-way-382425891,Rosemary Mission Hospitals,Tirunelveli,Tamil Nadu,"10/3, South Bye- Pass Road, Vannarpettai"
+osm-way-441776713,Government Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-way-547144284,Manuel Ortho Hospital,Kanyakumari,Tamil Nadu,"5/148D, Tirunelveli Mainroad, Thirupathisaram, Therekalputhoor"
+osm-way-551805512,கன்னியாகுமரி அரசு மருத்துவக் கல்லூரி மருத்துவமனை,Kanyakumari,Tamil Nadu,"Asaripallam, Main Road"
+osm-way-799844416,Rajas Dental College & Hospital,Tirunelveli,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-way-836150696,primary health centre,Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-way-850565299,Csi Hospital,Kanyakumari,Tamil Nadu,"International Cancer Centre, Neyyoor, Main Road, Neyyoor"
+osm-way-867616895,Government Ayurvedic Hospital Kuttamala,Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-way-904173410,"Public Health Care Centre ,Amboori",Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-way-928136638,Good Samaritian Hospital,Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-way-934156173,"Taluk Head Quarters Hospital, Parassala",Thiruvananthapuram,Kerala,"Tirunelveli, Tamil Nadu"
+osm-way-979391277,"Government Ayurvedi Hospital , Kalivilakam",Thiruvananthapuram,Kerala,"Nedumangad - Shorlacode Road, Trivandrum, Tirunelveli, Tamil Nadu, 695125"
+osm-way-1078660039,Central Hospital For Beedi Workers,Tirunelveli,Tamil Nadu,Mukkudal
+osm-way-1092912286,Government Siddha Medical College and Hospital,Tirunelveli,Tamil Nadu,"Murugankurichi, Palayamkottai, Tirunelveli"
+osm-way-1130840278,Rajakkamangalam PHC,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-way-1150601275,Annai Velankanni Hospital,Kanyakumari,Tamil Nadu,"Tirunelveli, Tamil Nadu"
+osm-way-1330717988,"Government Hospital, Kanniyakumari",Kanyakumari,Tamil Nadu,"Sf 605/2, Kanniyakumari, Antony Street"
+osm-node-6915292937,St.Marys Hospital,Kanyakumari,Tamil Nadu,"Junction, Nithiravilai, Erumanthurai Road"
+osm-node-6916013275,Pius Hospital,Kanyakumari,Tamil Nadu,"29/3A, Junction, Nithiravilai, Mankad Road"
+osm-node-6950270933,Ponnambalam Child Care Hospital,Thiruvananthapuram,Kerala,"Poovar Road,Neyyattinkara"
+osm-node-7082048062,Trinity Hospital,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-node-7128171706,Susrutha Ayurveda Hospital,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-node-7128171714,Mamal Hospital,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-node-7249361602,Rita Hospital,Kanyakumari,Tamil Nadu,"221/F, Bus Stand, Kollencode, Main Road"
+osm-node-7249361674,Francis Hospital,Kanyakumari,Tamil Nadu,"23-151, Near Arts College, Thoorhur & Po., College Road"
+osm-node-7249361684,Devadhas Hospial,Kanyakumari,Tamil Nadu,"College Road, Kalingarajapuram, Nithiravilai"
+osm-node-7391570811,"Homeo Hospital,Pezhummoodu",Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-node-7489331414,Family Health Centre Veeranakavu,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-node-7631878410,medical mission clinical lab,Thiruvananthapuram,Kerala,"olathanni,neyyatinkara, Trivandrum, Kanyakumari, Tamil Nadu"
+osm-node-7650519650,Mohan Clinic,Thiruvananthapuram,Kerala,"Mulamood, Kattakkada Kottoor Rd, Veeranakavu, Trivandrum, Kanyakumari, Tamil Nadu, 695575"
+osm-node-7733154003,JJS Homeo Hospital,Thiruvananthapuram,Kerala,"Uchakkada, Kulathoor"
+osm-node-7733154011,SM Hospital,Thiruvananthapuram,Kerala,Perumkadavila
+osm-node-7733154012,Sreevinayaka Hospital,Thiruvananthapuram,Kerala,"Chaikottukonam, Kollayil"
+osm-node-7733154016,Vasan Eye Care Hospital,Thiruvananthapuram,Kerala,"Krishnapuram, Neyyattinkara"
+osm-node-7733154049,Ponnupilla Vaidyar's Hospital,Kanyakumari,Tamil Nadu,Paarassala
+osm-node-7733154068,Thiraviam Hospital,Thiruvananthapuram,Kerala,"Uchakkada, Kulathoor"
+osm-node-7747100338,CVC Eye Care Hospital,Thiruvananthapuram,Kerala,"Neyyatinkara, Salem-Kochi-Kanyakumari Road, Trivandrum, Tamil Nadu"
+osm-node-8573995195,Family Health Care Centre,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-node-8574198746,Government Homeo Hospital,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-node-8995195332,CHC Perumkadavila,Thiruvananthapuram,Kerala,"perumkadavila-paliyode road, Perumkadavila, Kanyakumari, Tamil Nadu, 695124"
+osm-node-8995195335,Family Health Centre Kattakada,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-node-9039566956,PHC,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-way-742888839,Community Health Centre Perumkadavila,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-way-744323843,Saraswathy Hospital,Thiruvananthapuram,Kerala,Parassala
+osm-way-761432967,Family Health Centre Kollayil,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-way-799283215,Community Health Centre Kattakada,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-way-799837338,"Family Health Centre, Pozhiyoor",Thiruvananthapuram,Kerala,"Uchakkada - Pozhiyoor - Erayumanthurai Road, Trivandrum, Kanyakumari, Tamil Nadu, 695513"
+osm-way-800034009,"Family Health Centre, Kulathoor",Thiruvananthapuram,Kerala,"Uchakkada - Kulathoor Road, Trivandrum, Kanyakumari, Tamil Nadu, 695506"
+osm-way-817222429,mission hospital,Thiruvananthapuram,Kerala,"New NH66, Kanyakumari, Tamil Nadu"
+osm-way-863056820,Family Health Centre Amachal,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-way-923679950,Goverment Homeo Hospital,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-way-934162547,General Hospital Neyyattinkara,Thiruvananthapuram,Kerala,"Neyyattinkara, Kanyakumari, Tamil Nadu"
+osm-way-935428758,"Sanjeevani Hospital Cancer Herbal Care, Poozhikunn",Thiruvananthapuram,Kerala,"poozhikunn kulathoor Road, Trivandrum, Kanyakumari, Tamil Nadu, 695132"
+osm-way-961023771,Primary health center Perumpazhuthoor,Thiruvananthapuram,Kerala,"Poovar Neyyattinkara Rd, Manaluvila, Olathanni, Kerala 695133, Trivandrum, Kanyakumari, Tamil Nadu, 695133"
+osm-way-979380234,"Family Health Centre ,Poozhanadu",Thiruvananthapuram,Kerala,"Family Health Centre ,Poozhanadu, Thiruvananthapuram, Kanyakumari, Tamil Nadu, 695125"
+osm-way-979387243,"Government Homoeopathic Hospital ,Mandapathinkadavu",Thiruvananthapuram,Kerala,"Government Homoeopathic Hospital , Mandapathinkadavu, Mylakkara Road, Trivandrum, Kanyakumari, Tamil Nadu, 695125"
+osm-way-993271562,Urban Primary Health Centre Mampazhakkara,Thiruvananthapuram,Kerala,"Kanyakumari, Tamil Nadu"
+osm-way-1102623938,Lekshmi Ayurvedic Hospital And Panchakarma Centre,Thiruvananthapuram,Kerala,"Kallikkadu, Kanyakumari, Tamil Nadu"
+osm-node-600882700,Regional Institute of Ophthalmology,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-600882701,Dr Govindans Hospital,Thiruvananthapuram,Kerala,Thiruvananthapuram
+osm-node-1683009773,B.N.V. Hospital,Thiruvananthapuram,Kerala,"T.C. 65/006, Thiruvallam"
+osm-node-1685934999,"Cosmopolitan Hospital, Pattom",Thiruvananthapuram,Kerala,"Murinjapalam, Pattom"
+osm-node-1715814713,"Chaithanya Eye Hospital and Research Institute, Karamana",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-2066352047,Government Hospital Peroorkada,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-2331415964,University Health Center,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-2646853742,Regional Cancer Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-2694404350,CSI MIssion Hospital,Thiruvananthapuram,Kerala,"Urban Health Training Centre, (Dr.S.M.C.S.I. Medical College & Hospital Karakonam), Kazhakuttom"
+osm-node-2888745551,Government District Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-3844693056,Cocoland Panchakarma Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-3844717878,Dhanvantari,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-3904989125,Immunisation Clinic,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-4214066936,Navajeevan Naturopathy,Thiruvananthapuram,Kerala,"N.S.P Nagar-114,, Opp. Pattom St.mary’s School, Kesavadasapuram, Pattom P.O, Thiruvananthapuram, Kerala, 695004"
+osm-node-4546380919,Merry Land,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-4546380968,Oliva,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-4648645041,Casuality,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-4684828541,Government Eye Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-5286944523,Dental College OP Block,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-5418179737,saji hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-6819708995,"Ahalia Foundation Eye Hospital, Ulloor",Thiruvananthapuram,Kerala,"Near Ulloor Bridge, Medical College"
+osm-node-6950341730,Iris Eye Hospital,Thiruvananthapuram,Kerala,"N.I.T.Road,Near L.I.C. Office"
+osm-node-6950351886,Medical Trust Hospital And Maternity Home,Thiruvananthapuram,Kerala,Balaramapuram
+osm-node-6950565357,S.R.Hospital and Surgical Centre,Thiruvananthapuram,Kerala,"S.R.Lane,Ambalathara,Poonthura P.O"
+osm-node-6950706704,Sarala Memorial Hospital,Thiruvananthapuram,Kerala,Kilimanoor
+osm-node-6950983715,Karunya Hospital and Diabetic Centre,Thiruvananthapuram,Kerala,"Pothencode, Trivandrum"
+osm-node-6951956273,KTCT Hospital,Thiruvananthapuram,Kerala,"Chathanpara, Thottakkadu. P.O, Kallambalam"
+osm-node-6952037889,"Vasan Eye Care Hospital, Thiruvananthapuram",Thiruvananthapuram,Kerala,"Tc-2/1360, Trinity Tower, Opp Vidyuthi Bhavan, Pattom"
+osm-node-6953146308,Credence Hospital Private Limited,Thiruvananthapuram,Kerala,"Near Ulloor, Trivandrum"
+osm-node-6953158114,Santhigiri Ayurveda Hospital and Research Institute,Thiruvananthapuram,Kerala,"Govindhasm Building, Santhigiri P.O"
+osm-node-6953372874,Divya Prabha Eye Hospital,Thiruvananthapuram,Kerala,1360/2003 Padinjatil Lane Kumarapuram
+osm-node-6953715830,Sree Gokulam Medical College and Research Foundation,Thiruvananthapuram,Kerala,"Sree Gokulam Medical College, Venjaramoodu, P.O-Trivandrum"
+osm-node-6953845194,Rollands Hospital,Thiruvananthapuram,Kerala,"704 / 1990, Aralumood Neyyattinkara"
+osm-node-6953984027,GG Hospital,Thiruvananthapuram,Kerala,House No T C 12/2750/1
+osm-node-6954254596,"S K Hospital, Thiruvananthapuram",Thiruvananthapuram,Kerala,"Edappazhanji Junction, Pangode, Near Asianet Cable Vision Office"
+osm-node-6954349776,Vasudeva Vilasam Aryavaidyasala and Nursing Home,Thiruvananthapuram,Kerala,"H O Fort, Trivandrum"
+osm-node-6954415799,Leela Ravi Medical Trust Hospital,Thiruvananthapuram,Kerala,Venjaramood
+osm-node-6954882732,Lords Hospital,Thiruvananthapuram,Kerala,"Maharaja Lane, Anayara P.O"
+osm-node-6954906609,Samad Ivf Hospitals,Thiruvananthapuram,Kerala,"V V Road, Pattoor"
+osm-node-6956427996,K.J.K. Hospital,Thiruvananthapuram,Kerala,"Shawallace Lane, Nalanchira P.O"
+osm-node-6956497734,Pankajakasthuri Ayurveda Hospital Killi Kattakada Trivandrum,Thiruvananthapuram,Kerala,Kattakada
+osm-node-6956919899,Anithara Hospital,Thiruvananthapuram,Kerala,"Poovar, Trivandrum"
+osm-node-6957181000,Sri Ramakrishna Ashrama Charitable Hospital,Thiruvananthapuram,Kerala,"Swami Tattwarupananda,Adhyaksha"
+osm-node-6957395656,Gowreesha Hospital,Thiruvananthapuram,Kerala,Thiruvananthapuram
+osm-node-6957498583,Sanjeevani Ayurveda Hospital and Research Institute,Thiruvananthapuram,Kerala,Kumura Puram
+osm-node-6957927321,"Government Ayurveda College Hospital, Thiruvananthapuram",Thiruvananthapuram,Kerala,Thiruvananthapuram
+osm-node-6965700407,Arumana Hospital,Thiruvananthapuram,Kerala,Airport Road
+osm-node-6966156302,Chakrabarti Eye Care Centre,Thiruvananthapuram,Kerala,"H.No. 102, Kochulloor,Medical College"
+osm-node-6966379111,Meditrina Hospital,Thiruvananthapuram,Kerala,"Tc2/2362/1, Pattom"
+osm-node-7071462284,Govt Ayurveda Hospital,Thiruvananthapuram,Kerala,"Moonnukallinmoodu, Neyyattinkara, Trivandrum, Thiruvananthapuram, Kerala"
+osm-node-7071512287,Govt Homeopathy Hospital,Thiruvananthapuram,Kerala,"Moonnukallinmoodu, Neyyattinkara, Trivandrum, Thiruvananthapuram, Kerala"
+osm-node-7121583710,priya dental clinic,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7121623926,health centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7123988379,skincare speciality hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7128202512,Dr.Sudheendra Ghosh Clinic,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7128219746,Saraswathy Hospital City Center,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7130130077,Parvathy Hospital And Clinical Laboratory,Thiruvananthapuram,Kerala,"malayinkil pappanamcode road, Thiruvananthapuram, Kerala"
+osm-node-7130146047,Jayanthi hopital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7130170225,Taluk Head Quarters Hospital Malayinkeezhu,Thiruvananthapuram,Kerala,"Pongummoodu Road, Thiruvananthapuram, Kerala, 695571"
+osm-node-7130170227,"SAF Hospital, Vattappara",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7130171073,Travncore Hospital,Thiruvananthapuram,Kerala,"tachottukavu moongodu road, Thiruvananthapuram, Kerala, 695571"
+osm-node-7130204783,PNM Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7130275441,Family Health Center Maranalloor,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7130314017,kandala co-operative hospitel,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7169502350,Ayurveda Hospital Vamanapuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7169502351,Homeo Hospital Vamanapuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7210874059,"ESI Hospital, Peroorkada",Thiruvananthapuram,Kerala,"Near Bus Stand Opposite, Peroorkada"
+osm-node-7213378280,Siddha Hospital,Thiruvananthapuram,Kerala,"Moonnukallinmoodu, Neyyattinkara"
+osm-node-7213420553,Geetha Hospital,Thiruvananthapuram,Kerala,"Kanjirampara Road, Near Sivodaya Hospital, Kairali Nagar, Kanjirampara, Thiruvananthapuram"
+osm-node-7391570825,G C Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7459509594,Homeopathic Medical College Ground,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7461682131,akshaya,Thiruvananthapuram,Kerala,"sreekaryam, NH 66, Thiruvanathapuram, Thiruvananthapuram, Kerala, 695581"
+osm-node-7463183131,"Community Health center, Manacaud",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7466266937,Kavitha hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7466266958,safa hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7466481209,Welcare Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7466614019,Adithya Medicals,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7467957603,Puthenthope Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7468416871,Deepa Medicals,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7469064902,Govt. Homeopathic Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7469280507,Pankaja Kasthuri Ayurveda Medical College,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7469280542,Neyyar Medicity,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7470372913,Dr.Farook's Children & Women Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7471053933,Military Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7473867405,Babu Kuttan Skin Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7473867413,"PAYIs Pet clinic - veterinary hospital (Trivandrum Pet Clinic) , Veterinary medicines and Pet Supplies",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7474036437,Suchitra Medical Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7474036439,Saji Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7475509304,Govt. Siddha Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7479397376,Eye Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7479528437,Bava Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7480586177,Family Health Centre Thiruvallom,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7481820650,Family Health Centre Chettivilakam,Thiruvananthapuram,Kerala,"Kuravankonam-Maruthoor Road, Thiruvananthapuram, Kerala"
+osm-node-7481862970,Primary Health Centre Ulloor,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7481956976,Family Health Centre Mudakkal,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7487835025,Divya Medicals,Thiruvananthapuram,Kerala,"Kumarapuram Road, Thiruvananthapuram, Kerala, 695011"
+osm-node-7488451365,MVM Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7488451373,Dr.Abuz Hospital and Diabetic Speciality Care Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7488451375,Saradha Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7489360996,Primary Health centre Mukkola (Vizhinjam New),Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7489381762,Family Health centre Anad,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7489420883,Primary Health Centre kanjiramkulam,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7489615247,Primary Health centre Nagaroor,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7489640175,Family Health Centre Manickal,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7490168630,Kerala Government Multi Speciality Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7492509598,IRIS,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7494588643,Government Family Health Centre Alamcode,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7494660932,Government Homeo,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7498672975,Sai Vibhoothi Eye Care,Thiruvananthapuram,Kerala,"Melarannur, Karamana"
+osm-node-7500067846,Oasis Children's Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7501671308,Ayurdhara,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7501692082,Kolath Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7525540552,Sivodaya Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7631649806,community health center bhagavathipuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7631691383,vetenary hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7631691384,ayurveda dispensary,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7632298310,Samudrika Stores,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7632713480,Peroor Medical Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7634573161,Geethanjali Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7635962922,govt Ayurveda dispensary eruvaikonam,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-7730027499,Government Hospital,Thiruvananthapuram,Kerala,"Kalluvettankuzhy, Vizhinjam"
+osm-node-7730027685,Punarjani Hospital,Thiruvananthapuram,Kerala,Pettah
+osm-node-7730027694,Matha Ayurveda Eye Hospital and Panchakarma Centre,Thiruvananthapuram,Kerala,Kudappanakunnu
+osm-node-7730027696,Gandhi Smaraka Hospital and Clinical Laboratory,Thiruvananthapuram,Kerala,"Vizhinjam, Kovalam"
+osm-node-7730027700,Sakthi Hospital,Thiruvananthapuram,Kerala,"Pravachambalam, Nemom"
+osm-node-7730027701,Sree Krishna Hospital,Thiruvananthapuram,Kerala,Thirumala
+osm-node-7730027702,SM Hospital,Thiruvananthapuram,Kerala,Peringammala
+osm-node-7730027703,Sneha Hospital,Thiruvananthapuram,Kerala,"Pazhayakadalane, Balaramapuram"
+osm-node-7730027705,Nirmala Hospital,Thiruvananthapuram,Kerala,Vettukadu
+osm-node-7730027707,Sathgamaya Hospital,Thiruvananthapuram,Kerala,Nettayam
+osm-node-7730027708,M.M Hospital,Thiruvananthapuram,Kerala,Ooruttambalam
+osm-node-7730027709,Urban Primary Health Centre Attukal,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala, 695023"
+osm-node-7730027715,Dental Hospital,Thiruvananthapuram,Kerala,Peroorkada
+osm-node-7730027716,Wills Hospital,Thiruvananthapuram,Kerala,"Vizhinjam, Kovalam"
+osm-node-7730027717,Providence Hospital,Thiruvananthapuram,Kerala,Maruthankuzhi
+osm-node-7730027719,National Hospital,Thiruvananthapuram,Kerala,Attakulangara
+osm-node-7730027720,Parvathy Hospital,Thiruvananthapuram,Kerala,Balaramapuram
+osm-node-7730027721,Priya Hospital,Thiruvananthapuram,Kerala,"Punnamoodu, Pallichal"
+osm-node-7730027722,Corolla Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala, 695571"
+osm-node-7730027725,Kerala Ayurveda Samajam Hospital,Thiruvananthapuram,Kerala,Vazhuthacaud
+osm-node-7730027727,Sinduja Hospital,Thiruvananthapuram,Kerala,Vizhinjam
+osm-node-7730027728,Wellcare Hospital,Thiruvananthapuram,Kerala,"Vizhinjam, Kovalam"
+osm-node-7730027730,Dr. Giris Hospital,Thiruvananthapuram,Kerala,Kariyam
+osm-node-7730027732,Archana Hospital,Thiruvananthapuram,Kerala,"Sangumukham, Kannanthura"
+osm-node-7730027733,Holy Cross Hospital,Thiruvananthapuram,Kerala,"Shangumukham, Kannanthura"
+osm-node-7730027735,India Hospital,Thiruvananthapuram,Kerala,"Santhi Nagar, Thampanoor, Thiruvananthapuram"
+osm-node-7730027738,Urban Primary Health Centre Kalippankulam,Thiruvananthapuram,Kerala,"Kamal Nagar, Kamaleshwaram"
+osm-node-7730027743,SJ Hospital,Thiruvananthapuram,Kerala,"Vizhinjam, Kovalam"
+osm-node-7730027745,APN Hospital,Thiruvananthapuram,Kerala,"Uchakkada, Vizhinjam, Venganoor"
+osm-node-7730027746,Pulse Medicare Hospital,Thiruvananthapuram,Kerala,Mannanthala
+osm-node-7730027749,S.R Hospital,Thiruvananthapuram,Kerala,"Mukkolakal, Kallayam"
+osm-node-7730027759,KBM Hospital,Thiruvananthapuram,Kerala,Attakulangara
+osm-node-7730027761,Gitanjali Eye and ENT Hospital,Thiruvananthapuram,Kerala,Vazhuthacaud
+osm-node-7733014043,Kottakkal Arya Vaidyasala,Thiruvananthapuram,Kerala,"Goods Shed Road, Varkala"
+osm-node-7733014047,Attipra Ayurvedic Hospital,Thiruvananthapuram,Kerala,Kazhakkoottam
+osm-node-7733014050,D.M. Hospital,Thiruvananthapuram,Kerala,"Powdikonam, Thiruvananthapuram"
+osm-node-7733014051,Devaki Ayurveda Hospital,Thiruvananthapuram,Kerala,Kaniyapuram
+osm-node-7733014052,Sanjeevani Ayurveda Hospital,Thiruvananthapuram,Kerala,"Kurakkanni Temple Road, Varkala"
+osm-node-7733014055,Kaniyapuram Hospital,Thiruvananthapuram,Kerala,Kaniyapuram
+osm-node-7733014056,Government Ayurveda Hospital,Thiruvananthapuram,Kerala,Pullampara
+osm-node-7733014058,AR Hospital,Thiruvananthapuram,Kerala,Pallippuram
+osm-node-7733014059,Ancy Hospital,Thiruvananthapuram,Kerala,Venjarammoodu
+osm-node-7733014060,J R Hospital,Thiruvananthapuram,Kerala,Varkala
+osm-node-7733014061,Suja Hospital,Thiruvananthapuram,Kerala,Kazhakkoottam
+osm-node-7733014066,Nisha Hospital,Thiruvananthapuram,Kerala,Kallara
+osm-node-7733014070,Sneha Hospital,Thiruvananthapuram,Kerala,"Kallambalam - Nagaroor Road, Karavaram"
+osm-node-7733014073,Mission Hospital,Thiruvananthapuram,Kerala,"Pallinada, Ayanimoodu, Pothencode"
+osm-node-7733014076,Childrens Hospital,Thiruvananthapuram,Kerala,Navaikulam
+osm-node-7733014077,Fatima Hospital,Thiruvananthapuram,Kerala,Thumba
+osm-node-7733014083,Similia Homoeo Hospital,Thiruvananthapuram,Kerala,Karavaram
+osm-node-7733014086,Government Ayurveda Hospital,Thiruvananthapuram,Kerala,Thiruvananthapuram
+osm-node-7733014090,Dr. Subhashini Memorial Hospital,Thiruvananthapuram,Kerala,Kallambalam
+osm-node-7733014092,Oushadi Hospital,Thiruvananthapuram,Kerala,Kallambalam
+osm-node-7733014093,Al Neyadi Hospital,Thiruvananthapuram,Kerala,Thonnakkal
+osm-node-7733014099,"Stavyah Hospital, Varkala",Thiruvananthapuram,Kerala,Varkala
+osm-node-7733014100,CHM Hospital,Thiruvananthapuram,Kerala,Kallambalam
+osm-node-7733014102,Karthika Hospital,Thiruvananthapuram,Kerala,Chirayinkeezhu
+osm-node-7733014108,Devi Eye Hospital,Thiruvananthapuram,Kerala,"Temple Road, Varkala"
+osm-node-7733014109,Karunya Hospital,Thiruvananthapuram,Kerala,Kallambalam
+osm-node-7733014110,Olympia House Ayurveda,Thiruvananthapuram,Kerala,Varkala
+osm-node-7733014111,Trivandrum District Ayurveda Hospital,Thiruvananthapuram,Kerala,"Varkala Kallambalam Road, Varkala"
+osm-node-7733014112,Government Homoeo Hospital,Thiruvananthapuram,Kerala,Varkala
+osm-node-7733154017,CSI Mission Hospital,Thiruvananthapuram,Kerala,"Nellikkakuzhi, Kanjiramkulam"
+osm-node-7733154023,Sri Kochappi Asan Memorial Ayurveda Sidha Marma Traditional Hospital,Thiruvananthapuram,Kerala,Kottukal
+osm-node-7733154025,Gayathri Hospital,Thiruvananthapuram,Kerala,Poovar
+osm-node-7733154026,Athreya Research Center and Hospital,Thiruvananthapuram,Kerala,Vithura
+osm-node-7733154029,VV Hospital,Thiruvananthapuram,Kerala,Vithura
+osm-node-7733154035,SD Ayurveda Hospital,Thiruvananthapuram,Kerala,"Nellikkakuzhi, Kanjiramkulam"
+osm-node-7733154040,KC Hospital,Thiruvananthapuram,Kerala,Kanjiramkulam
+osm-node-7733154050,Anupama Hospital,Thiruvananthapuram,Kerala,"Kanjiramkulam Pulluvila Road, Kanjiramkulam"
+osm-node-7733154053,Snehadeepam Hospital,Thiruvananthapuram,Kerala,"Panthavila, Perumpazhuthoor"
+osm-node-7733154059,Sthira Ayurvedic Health Care Centre,Thiruvananthapuram,Kerala,Kanyarupara
+osm-node-7733154061,Dr. Chandrashekaran Memorial Hospital,Thiruvananthapuram,Kerala,Chullimanoor
+osm-node-7733154069,Brothers Hospital and Laboratory,Thiruvananthapuram,Kerala,Pulluvila
+osm-node-7733154070,Jaya Hospital,Thiruvananthapuram,Kerala,Kanjiramkulam
+osm-node-7733154075,Devi Hospital,Thiruvananthapuram,Kerala,Kottukal
+osm-node-8034816485,Govt Homoeo Dispensary,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8044553916,Community Health Centre Kanyakulangara,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8313647784,Clinic,Thiruvananthapuram,Kerala,"Kulathoor road, Trivandrum, Thiruvananthapuram, Kerala, 695581"
+osm-node-8318400134,ESI Dispensary,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8556104906,Pallichal Panchayat Hospital Thannivila,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8567333487,Maria Nilayam Health Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8570490656,"Primary Health Center, Vattiyoorkavu",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8572003534,Chithra Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8579375701,ayurveda,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8583448117,RYSA DENTAL CLINICS,Thiruvananthapuram,Kerala,"Subash Nagar, trivandrum, Thiruvananthapuram, Kerala, 695008"
+osm-node-8614951937,Primary Health Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8614970184,Ayurvedha,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8614985380,Primary Health Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8668118517,"Primary Health Centre, Pettah",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8747018537,Aradhana Hospitals,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8863522438,KERF ENT Speciality Hospital ( Kerala ENT Research Foundation ),Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8863522451,Dr. Jose Kumar,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8865001664,Dr Felson Francis (Veterinary Doctor),Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8886977417,Secretariate Health Clinic Thiruvananthapuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8888141429,Subcentre  PHC Kottukal,Thiruvananthapuram,Kerala,"Punnakulam, Vizhinjam, Kottukal, Kerala, Thiruvananthapuram, 695523"
+osm-node-8890500888,Prateeksha I.R.C.A. Deaddiction Centre,Thiruvananthapuram,Kerala,"Veli - Sanghumugham Road, Thiruvananthapuram, Kerala, 695007"
+osm-node-8897681580,Penuel Ayurvedic Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8898189550,Vettucaud Government Homoeo Dispensary,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8975223867,Mom's Care Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8977910016,S H Dispensary,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8995195330,CHC Pulluvila,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8995195334,FHC Balaramapuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-8995195336,Community Health Centre Iranimuttom,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9001187689,Pro Care Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9001187690,Karett Medical Center Pvt Ltd,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9001210206,St. Johns Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9001210207,KIMSHealth Medical Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9001210208,Mruthyunjaya Holistic Clinic,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9003063355,Leela Health Care,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9003063356,Skin Essentials,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9003063357,Brain and Bone Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9003063358,Krishnapillai Memorial Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9003063359,Daleview Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9081992683,thaluk headquarters hospital chirayinkeezhu,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9245403817,Medwing Medical Centre Medical Store,Thiruvananthapuram,Kerala,"Balaramapuram - Vizhinjam Road, Balaramapuram, Thiruvananthapuram, Kerala, 695501"
+osm-node-9252019543,Primary Health Care Avanakuzhi,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9310560041,Primary Health Center,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9417365037,Primery Helath Center Kanjiramkulam,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9417376173,Avinash Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9454943989,homeo dispensary,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9473702116,"Integrated Family Health Centre & Medical College Field Unit, Pangappara",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-9549236185,Taluk Hospital Nemom,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-10081809116,Travancore Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-10111017993,"Panchakarma Hospital,Old Block",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-10115023275,Deepthi Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-10722951580,Sree nandanam ayurveda hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-10794726164,BMC hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-11033839805,Eye hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-11074542508,Eye hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-11505543507,Ayurveda hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-11505562435,Women and Children Thycadu hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-11505691597,Taluk hospital fort,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-13951830770,Nims health care,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-13983080003,Kamala Ravi Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-node-14253046986,medical trust hsptl,Thiruvananthapuram,Kerala,"balaramapuram, Thiruvananthapuram, Kerala, 695501"
+osm-node-14486720259,SUT Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-157058657,Royale Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-172519606,Santhwana Hospital,Thiruvananthapuram,Kerala,"NCC Road, Ambalamukku"
+osm-way-253618398,Venad Hospital,Thiruvananthapuram,Kerala,"Kulavikonam, Nedumangadu, Trivandrum"
+osm-way-278495689,Mariya Nilayam Hospital PHC,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-344215885,"Women and Children Hospital, Thycaud",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-386663999,Medical College New OP Block,Thiruvananthapuram,Kerala,Thiruvanathapuram
+osm-way-404118698,"ഗവൺമെന്റ് ആയുർവേദ കോളേജ് ആശുപത്രി, തിരുവനന്തപുരം",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-475938188,AJ Hospital,Thiruvananthapuram,Kerala,"Market Road, Trivandrum, Thiruvananthapuram, Kerala, 695582"
+osm-way-598930994,AyurMana | Dharma Ayurveda Centre for Advanced Healing,Thiruvananthapuram,Kerala,"Maruthummoodu-Aruvikkarakkonam Road, Thiruvananthapuram, Kerala, 695584"
+osm-way-697796791,"Sree Avittam Thirunnal Hospital, Thiruvananthapuram",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-716562582,TSC Hospital,Thiruvananthapuram,Kerala,"NH47, Bypass Road, kulathur, THIRUVANANTHAPURAM, Thiruvananthapuram, Kerala, 695583"
+osm-way-730841180,Community Health Centre Poovar,Thiruvananthapuram,Kerala,"Poovar, Trivandrum"
+osm-way-734746810,NIMS Hospital,Thiruvananthapuram,Kerala,"Aralummooduro, Neyyaitinkara"
+osm-way-742469041,SUT AMS Mother and Child Hospital,Thiruvananthapuram,Kerala,Manacaud
+osm-way-742758031,Community Health Centre Kallara,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-742859365,Family Health Centre Vamanapuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-743287900,Anadiyil Hospital,Thiruvananthapuram,Kerala,"Thekkummood Junction,Pattam,Trivendrum"
+osm-way-746561130,C.H.M.M.S.I.M.C Pangappara,Thiruvananthapuram,Kerala,"Uliyalthura, Thiruvananthapuram, Kerala, 695581"
+osm-way-749758445,Valsala Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-762822622,Primary Health Centre Maranalloor,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-763021248,GOVT Ayurvedic Dispensary,Thiruvananthapuram,Kerala,"NSS Karayogam Road., Thiruvananthapuram, Kerala, 695028"
+osm-way-763028613,Mission Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-763029323,Steepha ns Dental Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-763036790,PMS Dental Collage,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-764500744,"Family Health Centre, Thonnakkal",Thiruvananthapuram,Kerala,"Vengode- Keezhthonnakkal, Trivandrum, Thiruvananthapuram, Kerala, 695313"
+osm-way-787566053,kalpadi,Thiruvananthapuram,Kerala,"Salem-Kochi-Kanyakumari Road, Balaramapuram, Thiruvananthapuram, Kerala, 695501"
+osm-way-797042802,Urban Primary Health Centre Muttada,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-797064343,KBVM Ayurveda Madom,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-797330652,sanghi medical centre,Thiruvananthapuram,Kerala,"sanghi meical centre, MC Road, nalanchira, Thiruvananthapuram, Kerala, 695015"
+osm-way-797825265,Taluk Hospital Vithura,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-797839801,ENT,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-797839802,swamiji hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-797896917,Coastal Speciality Hospital Valiyathura,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-797931799,Urban Primary Health Centre Nanthancode,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-798100735,IMB Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-798461827,KJK Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-798464186,Taluk Head Quarters Hospital Chirayinkeezhu,Thiruvananthapuram,Kerala,"Chirayinkeezhu, Thiruvananthapuram, Kerala"
+osm-way-798475628,Government Taluk Hospital,Thiruvananthapuram,Kerala,"Nedumangad Road, Attingal, Thiruvananthapuram, Kerala"
+osm-way-798617092,Government Homoeo Hospital Karakulam,Thiruvananthapuram,Kerala,"Uttukuzhi Homeo - Mailadumpara Road, Thiruvananthapuram, Kerala"
+osm-way-798619757,sanjose hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-798749760,EC High School,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-798764146,Childrens Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-799270383,"Primary Health centre , Madathara",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-799287396,Puthenthope Community Health Centre Hospital,Thiruvananthapuram,Kerala,"Puthenthope, Kerala, Thiruvananthapuram"
+osm-way-799300673,"Community Health Centre, Vilappil",Thiruvananthapuram,Kerala,"Sasthampara-Vilappilsala road, Villapilshala, Thiruvananthapuram, Kerala, 695573"
+osm-way-799307872,"Community Health Centre, Anchuthengu",Thiruvananthapuram,Kerala,"Chilakkoor_Vallakkadavu Road, Anchuthengu, Thiruvananthapuram, Kerala, 695309"
+osm-way-799394962,Urban Primary Health Centre Vattiyoorkavu,Thiruvananthapuram,Kerala,"vattiyoorkav, Thiruvananthapuram, Kerala"
+osm-way-800040996,Family Health Centre Thonippara,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-800723021,Family  Health Centre Veli,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-800723615,Family Health Centre Puthukurichy,Thiruvananthapuram,Kerala,"Puthukurichy, Kerala, Thiruvananthapuram, 695303"
+osm-way-800772584,Mental Health Centre Peroorkada,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-800773987,"Chest Diseases Hospital, Pulayanarkottah",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-800776336,Government Ayurvedic Maternity Hospital Poojappura,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-801330727,Govt Family Health Centre Alamcode,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-801397535,Chitra hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-817489163,District Model Hospital Peroorkada,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-817489170,amerdeep eye care centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-817607837,"Abhaya Hospital, Peyad",Thiruvananthapuram,Kerala,"tachottukavu moongodu road, peyad, Thiruvananthapuram, Kerala, 695573"
+osm-way-828019447,"Government Homeo Hospital, Vilavoorkal",Thiruvananthapuram,Kerala,"machel road, Malayinkeezhu, Thiruvananthapuram, Kerala, 695573"
+osm-way-828350889,V J Hospital,Thiruvananthapuram,Kerala,Vattappara
+osm-way-828350927,PSTM Hospital,Thiruvananthapuram,Kerala,Andoorkonam
+osm-way-835318155,Alpha Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-835877927,Sree Krishna Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-852612802,Family Health centre Karakulam,Thiruvananthapuram,Kerala,"Vattapara, Thiruvananthapuram, Kerala"
+osm-way-863069601,"Family Health Centre, Vilavoorkal",Thiruvananthapuram,Kerala,"pottayil - malayam road, peyad, Thiruvananthapuram, Kerala, 695573"
+osm-way-867608464,Primary Health Centre Kalliyoor,Thiruvananthapuram,Kerala,"Peringammala, Thiruvananthapuram, Kerala, 695042"
+osm-way-867612599,Community Health Centre Malayinkeezhu,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-867619541,Vellanad Block Panchayath Community Health Centre,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-867673367,Family  Health Centre Vattiyoorkavu,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-867783145,Primary Health Centre Azhoor,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-867799578,Family Health Centre Anakudi,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-886155521,District Hospital Nedumangadu,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-893967374,"Primary Health Centre, Andoorkonam",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-894450565,Rohini Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-899908127,Keshavapuram Community Health Center,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-905693123,PRS hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-905722893,paruthippally,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-906464776,Government Animal Hospital Pallichal,Thiruvananthapuram,Kerala,"pallichal, Thiruvananthapuram, Kerala, 695141"
+osm-way-906642947,Ananthapuri Hospital,Thiruvananthapuram,Kerala,"31-1424, Chacka, N.H. Bypass"
+osm-way-906779694,E S I Dispensary Balaramapuram,Thiruvananthapuram,Kerala,"nemom - punnamoodu road, vedivachankoil, pallichal, Thiruvananthapuram, Kerala, 695042"
+osm-way-906782140,Peringamala public Health Centre,Thiruvananthapuram,Kerala,"peringammala, pallichal, Thiruvananthapuram, Kerala, 695042"
+osm-way-906783853,Prakruti Ayurvedic Clinic & Vaidyaratnam Oushadhasala,Thiruvananthapuram,Kerala,"kattakada road, pravachambalam - ooruttambalam road, Pallichal, Kerala, Thiruvananthapuram"
+osm-way-910881921,JR Homeo Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram - Ponmudi Road, Tholicode, Kerala, 695541"
+osm-way-932048297,Modern Smile Care And Health Care,Thiruvananthapuram,Kerala,"Aramkallu - Keezhekallayam Road., Thiruvananthapuram, Kerala, 695564"
+osm-way-932633207,Medical Mission Speciality Hospital,Thiruvananthapuram,Kerala,"Palode, Thiruvananthapuram, Kerala, 695563"
+osm-way-933705332,"Community Health Centre,Palode",Thiruvananthapuram,Kerala,"Thiruvanathapuram - Thenmala Road, Thiruvananthapuram, Kerala, 695562"
+osm-way-933926946,"Popular Homoeo Clinic, Mangalaathukonam",Thiruvananthapuram,Kerala,"Salem-Kochi-Kanyakumari Road, Thiruvananthapuram, Kerala, 695501"
+osm-way-934158669,"Public Health Center, Athiyannur Panchayat",Thiruvananthapuram,Kerala,"Kodangavila- Olathanni, Trivandrum, Thiruvananthapuram, Kerala, 695133"
+osm-way-938824491,Mannanthala mch unit,Thiruvananthapuram,Kerala,"MC Road, Mannanthala, Thiruvananthapuram, Kerala"
+osm-way-941798571,Subcentre Kulamuttom,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-941807280,Subcentre Kannankara,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-941808416,"Community Health Centre, Manamboor",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-945145473,"Office,PERUMATHURA FHC",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-945145474,Family Health Centre Perumathura,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-945155370,Family  Health Centre Vakkom,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-956295127,District TB Centre Thiruvananthapuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-956297247,primary health centre Vellayani,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-956301246,Family Health Centre Vembayam,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-956335591,"Family Health Centre Madavoor, Chalamkonam",Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-957021035,Family Health Centre Mukkola,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-961009646,Family Health Centre Jagathy,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-961018659,Family Health Centre Uzhamalakkal,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-961022582,Family Health Centre Peringammala,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-962909059,Ayurvedic Hospital Cheramanthuruth,Thiruvananthapuram,Kerala,"Cheramanthuruth, Thiruvananthapuram, Kerala"
+osm-way-972292277,"Community Health Centre, Pulluvila",Thiruvananthapuram,Kerala,"Pulluvila, Trivandrum"
+osm-way-974091744,Urban Primary Health Centre Chalai,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-993207645,Primary Health Centre Karamana,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-993246320,Urban Primary Health Centre Kannammoola,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-993274790,Urban Primary Health Centre Palkulangara,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-993281893,Urban Primary Health Centre Rajaji Nagar,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-993283659,Urban Primary Health Centre Thrikkannapuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-993284044,Urban Primary Health Centre Vettukadu,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-997478913,Nemom Zone,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1002182821,Primary Health Centre Chappath,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1002489978,Sub Centre Primary Health Care sub centre Maruthoorkonam,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1002489984,Primary Health Center Mannottukonam,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1002489986,Primary Health Care Payatuvila,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1008804095,Primary Health Centre Parangimamvila,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1015920506,Srividhyaraja homeopathic dispensary,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1018700473,Primary Health Centre Kandala,Thiruvananthapuram,Kerala,"Neyyattinkara - Kattakada Road, Thiruvananthapuram, Kerala, 695512"
+osm-way-1060238031,government homio hospital,Thiruvananthapuram,Kerala,"Kakkamoola Road, Kakkamoola, Thiruvananthapuram, Kerala, 695042"
+osm-way-1060243891,Government Veterinary Hospital,Thiruvananthapuram,Kerala,"Kakkamoola Road, Kakkamoola, Thiruvananthapuram, Kerala, 695042"
+osm-way-1081587511,"Railway Hospital, Trivandrum",Thiruvananthapuram,Kerala,"Railway hospitl Road, trivandrum, Thiruvananthapuram, Kerala, 695024"
+osm-way-1084222079,Pullampara Government Veterinary Hospital,Thiruvananthapuram,Kerala,"Pullampara Government Veterinary Hospital, puthenaplam-venjaramood Road, Thiruvananthapuram, Kerala"
+osm-way-1105801878,Anupama Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1130586933,Jubilee Memorial Hospital,Thiruvananthapuram,Kerala,"Lane Palayam, Thiruvananthapuram"
+osm-way-1130639769,General Hospital Thiruvananthapuram,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1197027516,government chest disease hospital,Thiruvananthapuram,Kerala,"pulayanarkotta Rd, Trivandrum, Thiruvananthapuram, Kerala, 695033"
+osm-way-1202905961,saradha medicals,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1203272965,Sadgamaya Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1209856174,Pran Fertility Centre,Thiruvananthapuram,Kerala,"Kumarapuram, Thiruvananthapuram, Kerala, 695011"
+osm-way-1301683953,Infirmary,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1416525718,Sree Uthradam Thirunal Hospital,Thiruvananthapuram,Kerala,"Thiruvananthapuram, Kerala"
+osm-way-1427151740,NEW MANGALA MEDICAL CENTRE (NMMC),Thiruvananthapuram,Kerala,"Jawahar Park, Near Railway Station, Varkala - Parippally - Madathara Road, Varkala, Thiruvananthapuram, Kerala, 695141"
+osm-way-1429899375,Government Taluk Hospital Varkala,Thiruvananthapuram,Kerala,"Government Taluk Hospital, Varkala - Kallambalam Road, Varkala, Thiruvananthapuram, Kerala, 695141"
